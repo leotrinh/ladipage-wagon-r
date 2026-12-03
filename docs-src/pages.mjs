@@ -43,9 +43,10 @@ export const pages = [
 <h1>Installation</h1>
 <ol class="steps">
 <li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.1.0_x64-setup.exe</code>, about 2.8 MB).</li>
-<li><b>Run it</b> and choose an install folder. All data — server builds, sites, databases — lives in this folder, so pick a drive with space.</li>
-<li><b>Open Wagon R</b> and click <b>Install stack</b>. Pick the versions you want; Wagon R downloads the official builds.</li>
+<li><b>Run it</b> and choose an install folder, for example <code>D:\\WagonR</code>. All data — server builds, sites, databases, logs — lives in this folder, so pick a drive with space. If you keep the per-user default, Wagon R uses <code>%USERPROFILE%\\WagonR</code>.</li>
+<li><b>Open Wagon R</b> and click <b>Install stack</b>, or pick versions yourself in the <b>Downloads</b> tab. Wagon R downloads the official builds.</li>
 </ol>
+<p>The folder holds <code>bin</code>, <code>data</code>, <code>etc</code>, <code>logs</code> and <code>www</code>. Your projects go in <code>www</code>.</p>
 {{img:install-stack.png|Install stack with version choices}}
 <h2>What can be installed</h2>
 <table><thead><tr><th>Service</th><th>Versions</th></tr></thead><tbody>
@@ -57,15 +58,26 @@ export const pages = [
 <tr><td>Mailpit</td><td>official build</td></tr>
 </tbody></table>
 <p class="note">Windows may ask for permission when Wagon R updates the hosts file or trusts the local HTTPS certificate. That is expected.</p>
+<h2>Default ports</h2>
+<table><thead><tr><th>Service</th><th>Port</th></tr></thead><tbody>
+<tr><td>Apache</td><td><code>80</code>, HTTPS <code>443</code></td></tr>
+<tr><td>Nginx</td><td><code>8080</code>, HTTPS <code>8443</code></td></tr>
+<tr><td>MySQL</td><td><code>3306</code></td></tr>
+<tr><td>PHP FastCGI</td><td><code>9071</code></td></tr>
+<tr><td>Redis</td><td><code>6379</code></td></tr>
+<tr><td>Mailpit</td><td>SMTP <code>1025</code>, web UI <code>8025</code></td></tr>
+</tbody></table>
+<p>Change them in <b>Settings → Ports</b>.</p>
 <h2>Moving or uninstalling</h2>
-<p>Because everything is in the install folder, the setup is portable. To remove Wagon R, uninstall it from Windows Settings; back up your sites and databases in the install folder first if you want to keep them.</p>` },
+<p>Because everything is in the install folder, the setup is portable. Uninstalling Wagon R keeps your data folder, so your sites and databases stay where they are.</p>` },
     vi: { title: "Cài đặt", body: `
 <h1>Cài đặt</h1>
 <ol class="steps">
 <li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.1.0_x64-setup.exe</code>, khoảng 2.8 MB).</li>
-<li><b>Chạy</b> và chọn thư mục cài. Mọi dữ liệu — bản server, site, database — nằm trong thư mục này, nên chọn ổ còn nhiều chỗ.</li>
-<li><b>Mở Wagon R</b> và bấm <b>Install stack</b>. Chọn phiên bản cần dùng; Wagon R tải bản chính thức về.</li>
+<li><b>Chạy</b> và chọn thư mục cài, ví dụ <code>D:\\WagonR</code>. Mọi dữ liệu — bản server, site, database, log — nằm trong thư mục này, nên chọn ổ còn nhiều chỗ. Nếu giữ mặc định cài theo người dùng, Wagon R dùng <code>%USERPROFILE%\\WagonR</code>.</li>
+<li><b>Mở Wagon R</b> và bấm <b>Install stack</b>, hoặc tự chọn phiên bản trong tab <b>Downloads</b>. Wagon R tải bản chính thức về.</li>
 </ol>
+<p>Thư mục gồm <code>bin</code>, <code>data</code>, <code>etc</code>, <code>logs</code> và <code>www</code>. Dự án của bạn đặt trong <code>www</code>.</p>
 {{img:install-stack.png|Install stack với các lựa chọn phiên bản}}
 <h2>Có thể cài những gì</h2>
 <table><thead><tr><th>Dịch vụ</th><th>Phiên bản</th></tr></thead><tbody>
@@ -77,8 +89,18 @@ export const pages = [
 <tr><td>Mailpit</td><td>bản chính thức</td></tr>
 </tbody></table>
 <p class="note">Windows có thể hỏi quyền khi Wagon R cập nhật file hosts hoặc tin cậy chứng chỉ HTTPS local. Đó là bình thường.</p>
+<h2>Cổng mặc định</h2>
+<table><thead><tr><th>Dịch vụ</th><th>Cổng</th></tr></thead><tbody>
+<tr><td>Apache</td><td><code>80</code>, HTTPS <code>443</code></td></tr>
+<tr><td>Nginx</td><td><code>8080</code>, HTTPS <code>8443</code></td></tr>
+<tr><td>MySQL</td><td><code>3306</code></td></tr>
+<tr><td>PHP FastCGI</td><td><code>9071</code></td></tr>
+<tr><td>Redis</td><td><code>6379</code></td></tr>
+<tr><td>Mailpit</td><td>SMTP <code>1025</code>, giao diện web <code>8025</code></td></tr>
+</tbody></table>
+<p>Đổi trong <b>Settings → Ports</b>.</p>
 <h2>Di chuyển hoặc gỡ cài đặt</h2>
-<p>Vì mọi thứ nằm trong thư mục cài nên bộ cài di động được. Muốn gỡ, gỡ Wagon R trong Windows Settings; nếu cần giữ site và database thì sao lưu thư mục cài trước.</p>` } },
+<p>Vì mọi thứ nằm trong thư mục cài nên bộ cài di động được. Gỡ Wagon R vẫn giữ lại thư mục dữ liệu, nên site và database còn nguyên.</p>` } },
 
   { slug: "quick-start", group: "start",
     en: { title: "Your first project", desc: "Create a PHP, WordPress or Laravel site in Wagon R.", body: `
@@ -107,14 +129,18 @@ export const pages = [
   { slug: "operations", group: "start",
     en: { title: "Basic usage", desc: "Start, stop, tray menu and everyday tips.", body: `
 <h1>Basic usage</h1>
+<h2>The window</h2>
+<p>The sidebar has six tabs: <b>Services</b>, <b>Sites</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> and <b>Downloads</b>. At the bottom are the theme toggle, the EN/VI switch, <b>Settings</b> and <b>About</b>.</p>
 <h2>Start and stop</h2>
-<p>Each service has its own start, stop and restart. <b>Start All</b> brings up the whole stack in one click. The same controls are in the tray menu, so you can close the window and keep working.</p>
-{{img:tray.png|Wagon R tray menu}}
-<h2>Autostart</h2>
-<p>Turn on autostart to launch Wagon R with Windows.</p>
+<p>On <b>Services</b>, each row has a version dropdown and <b>Start</b> / <b>Stop</b> / <b>Restart</b>. <b>Start All</b> starts Apache, PHP and MySQL by default; once they all run it is replaced by the red <b>Stop All</b>.</p>
+{{img:main-window.png|Services tab with Stop All}}
+<h2>Tray menu</h2>
+<p>Close the window and Wagon R keeps running in the tray. The tray menu opens the window, controls the services and has <b>About Wagon R</b> and <b>Quit</b>. Only one Wagon R runs at a time: launching it again brings the open window to the front.</p>
+<h2>Settings</h2>
+<p><b>Settings</b> is a full page with <b>General</b> (autostart and more), <b>Ports</b> and <b>Cloudflare Tunnel</b>. Press <b>Back to app</b> or <kbd>Esc</kbd> to return.</p>
+{{img:settings.png|Settings, General}}
 <h2>Theme and language</h2>
 <p>Switch between light and dark in one click. The interface is available in English and Vietnamese.</p>
-{{img:settings.png|Settings}}
 <h2>Tips</h2>
 <ul>
 <li>If a service will not start, check <a href="/docs/ports-logs">port conflicts and logs</a> first.</li>
@@ -122,14 +148,18 @@ export const pages = [
 </ul>` },
     vi: { title: "Sử dụng cơ bản", body: `
 <h1>Sử dụng cơ bản</h1>
+<h2>Cửa sổ</h2>
+<p>Thanh bên có sáu tab: <b>Services</b>, <b>Sites</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> và <b>Downloads</b>. Phía dưới là nút đổi giao diện, nút EN/VI, <b>Settings</b> và <b>About</b>.</p>
 <h2>Bật và tắt</h2>
-<p>Mỗi dịch vụ có nút bật, tắt, khởi động lại riêng. <b>Start All</b> bật cả stack bằng một cú nhấp. Các nút này cũng có trong menu khay, nên có thể đóng cửa sổ mà vẫn làm việc.</p>
-{{img:tray.png|Menu khay của Wagon R}}
-<h2>Tự khởi động</h2>
-<p>Bật autostart để Wagon R chạy cùng Windows.</p>
+<p>Ở <b>Services</b>, mỗi dòng có ô chọn phiên bản và nút <b>Start</b> / <b>Stop</b> / <b>Restart</b>. <b>Start All</b> mặc định bật Apache, PHP và MySQL; khi tất cả đã chạy, nút đổi thành <b>Stop All</b> màu đỏ.</p>
+{{img:main-window.png|Tab Services với nút Stop All}}
+<h2>Menu khay</h2>
+<p>Đóng cửa sổ thì Wagon R vẫn chạy dưới khay. Menu khay mở lại cửa sổ, điều khiển dịch vụ, có <b>About Wagon R</b> và <b>Quit</b>. Mỗi lúc chỉ chạy một Wagon R: mở lần nữa sẽ đưa cửa sổ đang mở lên trước.</p>
+<h2>Cài đặt</h2>
+<p><b>Settings</b> là một trang riêng gồm <b>General</b> (tự khởi động…), <b>Ports</b> và <b>Cloudflare Tunnel</b>. Bấm <b>Back to app</b> hoặc <kbd>Esc</kbd> để quay lại.</p>
+{{img:settings.png|Cài đặt, General}}
 <h2>Giao diện và ngôn ngữ</h2>
 <p>Đổi sáng/tối bằng một cú nhấp. Giao diện có tiếng Anh và tiếng Việt.</p>
-{{img:settings.png|Cài đặt}}
 <h2>Mẹo</h2>
 <ul>
 <li>Dịch vụ không chạy? Xem <a href="/docs/ports-logs">xung đột cổng và log</a> trước.</li>
@@ -139,12 +169,12 @@ export const pages = [
   { slug: "pretty-urls", group: "features",
     en: { title: "Pretty URLs (.test)", desc: "Automatic .test domains in Wagon R.", body: `
 <h1>Pretty URLs</h1>
-<p>Every project folder gets its own domain: <code>blog</code> becomes <code>blog.test</code>. Wagon R writes the virtual host and adds the hosts-file entry for you, and removes them when the folder goes away.</p>
+<p>Every folder in <code>www</code> inside your Wagon R folder gets its own domain: <code>www\\blog</code> becomes <code>blog.test</code>. Wagon R writes the virtual host and adds the hosts-file entry for you, and removes them when the folder goes away.</p>
 {{img:sites.png|Sites list with .test domains}}
 <p>Works with both Apache and Nginx; PHP runs through FastCGI shared by both.</p>` },
     vi: { title: "URL đẹp (.test)", body: `
 <h1>URL đẹp</h1>
-<p>Mỗi thư mục dự án có tên miền riêng: <code>blog</code> thành <code>blog.test</code>. Wagon R tự ghi virtual host và thêm dòng vào file hosts, và gỡ đi khi thư mục không còn.</p>
+<p>Mỗi thư mục trong <code>www</code> của thư mục Wagon R có tên miền riêng: <code>www\\blog</code> thành <code>blog.test</code>. Wagon R tự ghi virtual host và thêm dòng vào file hosts, và gỡ đi khi thư mục không còn.</p>
 {{img:sites.png|Danh sách site với tên miền .test}}
 <p>Chạy được với cả Apache và Nginx; PHP chạy qua FastCGI dùng chung.</p>` } },
 
@@ -162,11 +192,23 @@ export const pages = [
     en: { title: "PHP versions", desc: "PHP 7.4, 8.2 and 8.3 in Wagon R.", body: `
 <h1>PHP versions</h1>
 <p>Wagon R can install PHP 7.4, 8.2 and 8.3. PHP runs as FastCGI and is shared by Apache and Nginx, so switching web server does not change your PHP setup.</p>
-<div class="soon-box"><b>In progress</b><p>Full editing of <code>php.ini</code>, <code>my.ini</code>, httpd and nginx config inside the app, and a PHP extension manager that finds and installs extensions such as ionCube, Xdebug, MongoDB and Redis.</p></div>` },
+<h2>Switch version</h2>
+<p>Open <b>Config → PHP</b>. <b>Active PHP</b> shows the current version, with one button per installed version; click one to switch (PHP restarts). Buttons like <b>+ PHP 8.2</b> download more versions from windows.php.net.</p>
+{{img:config.png|Config, PHP: active version, php.ini and extensions}}
+<h2>Extensions</h2>
+<p>Each PHP version has its own extensions. <b>Find &amp; install</b> fetches ionCube, Xdebug, MongoDB, Redis, APCu and others from PECL, xdebug.org and ioncube.com.</p>
+<h2>Your own config</h2>
+<p>The editors in <b>Config</b> write <code>user.ini</code>, <code>user.conf</code> and <code>user.cnf</code>. These override the configs Wagon R generates and are never overwritten, so your changes survive updates and version switches.</p>` },
     vi: { title: "Phiên bản PHP", body: `
 <h1>Phiên bản PHP</h1>
 <p>Wagon R cài được PHP 7.4, 8.2 và 8.3. PHP chạy dạng FastCGI, dùng chung cho Apache và Nginx, nên đổi web server không ảnh hưởng thiết lập PHP.</p>
-<div class="soon-box"><b>Đang phát triển</b><p>Chỉnh sửa đầy đủ <code>php.ini</code>, <code>my.ini</code>, cấu hình httpd và nginx ngay trong app, và trình quản lý extension PHP tự tìm và cài ionCube, Xdebug, MongoDB, Redis…</p></div>` } },
+<h2>Đổi phiên bản</h2>
+<p>Mở <b>Config → PHP</b>. <b>Active PHP</b> hiện phiên bản đang dùng, mỗi phiên bản đã cài có một nút; bấm để đổi (PHP sẽ khởi động lại). Nút như <b>+ PHP 8.2</b> tải thêm phiên bản từ windows.php.net.</p>
+{{img:config.png|Config, PHP: phiên bản đang dùng, php.ini và extension}}
+<h2>Extension</h2>
+<p>Mỗi phiên bản PHP có extension riêng. <b>Find &amp; install</b> tải ionCube, Xdebug, MongoDB, Redis, APCu… từ PECL, xdebug.org và ioncube.com.</p>
+<h2>Cấu hình riêng của bạn</h2>
+<p>Các trình sửa trong <b>Config</b> ghi vào <code>user.ini</code>, <code>user.conf</code> và <code>user.cnf</code>. Các file này ghi đè cấu hình Wagon R sinh ra và không bao giờ bị ghi lại, nên thay đổi của bạn còn nguyên khi cập nhật hay đổi phiên bản.</p>` } },
 
   { slug: "database", group: "features",
     en: { title: "Databases", desc: "MySQL, Adminer and importing data.", body: `
@@ -204,19 +246,39 @@ export const pages = [
     en: { title: "Ports & logs", desc: "Port-conflict detection and live logs.", body: `
 <h1>Ports &amp; logs</h1>
 <h2>Port conflicts</h2>
-<p>When a port such as 80, 443 or 3306 is already taken, Wagon R tells you which process and PID holds it, so you know what to close.</p>
+<p>When a port such as 80, 443 or 3306 is already taken, Wagon R shows the program, its PID and its path. Open its folder, or click <b>Kill</b> (it asks for confirmation first).</p>
 {{img:port-conflict.png|Port conflict showing process and PID}}
+<p>Ports inside ranges Windows reserves for Hyper-V or WSL are detected too, with a <b>Release reserved ports (admin)</b> button. <b>Tools → Ports</b> lists every listening port.</p>
+{{img:tools-ports.png|Tools, Ports in use}}
 <h2>Live log viewer</h2>
 <p>Follow service logs live inside the app while you debug.</p>
 {{img:logs.png|Live log viewer}}` },
     vi: { title: "Cổng & log", body: `
 <h1>Cổng &amp; log</h1>
 <h2>Xung đột cổng</h2>
-<p>Khi một cổng như 80, 443 hay 3306 đã bị chiếm, Wagon R cho biết tiến trình và PID nào đang giữ, để bạn biết cần tắt gì.</p>
+<p>Khi một cổng như 80, 443 hay 3306 đã bị chiếm, Wagon R hiện chương trình, PID và đường dẫn của nó. Mở thư mục của nó, hoặc bấm <b>Kill</b> (có hỏi xác nhận trước).</p>
 {{img:port-conflict.png|Xung đột cổng hiện tiến trình và PID}}
+<p>Cổng nằm trong dải Windows giữ cho Hyper-V hoặc WSL cũng được phát hiện, kèm nút <b>Release reserved ports (admin)</b>. <b>Tools → Ports</b> liệt kê mọi cổng đang lắng nghe.</p>
+{{img:tools-ports.png|Tools, các cổng đang dùng}}
 <h2>Xem log trực tiếp</h2>
 <p>Theo dõi log dịch vụ trực tiếp trong app khi debug.</p>
 {{img:logs.png|Trình xem log trực tiếp}}` } },
+
+  { slug: "share", group: "features",
+    en: { title: "Share a site", desc: "Share a local site on the internet with Cloudflare Tunnel.", body: `
+<h1>Share a site</h1>
+<p>Click the cloud button on a site row in <b>Sites</b> to get a public <code>https://….trycloudflare.com</code> address through a Cloudflare quick tunnel. No account needed — handy for showing work to a client or testing webhooks.</p>
+{{img:sites-share-tunnel.png|A site shared through a Cloudflare quick tunnel}}
+<h2>Your own domain</h2>
+<p>In <b>Settings → Cloudflare Tunnel</b>, enter a tunnel token, an API token and your domain. Shared sites then get <code>site.yourdomain</code>.</p>
+{{img:settings-tunnel.png|Settings, Cloudflare Tunnel}}` },
+    vi: { title: "Chia sẻ site", body: `
+<h1>Chia sẻ site</h1>
+<p>Bấm nút đám mây trên dòng site ở <b>Sites</b> để có địa chỉ công khai <code>https://….trycloudflare.com</code> qua Cloudflare quick tunnel. Không cần tài khoản — tiện cho khách xem thử hay test webhook.</p>
+{{img:sites-share-tunnel.png|Site được chia sẻ qua Cloudflare quick tunnel}}
+<h2>Tên miền riêng</h2>
+<p>Trong <b>Settings → Cloudflare Tunnel</b>, nhập tunnel token, API token và tên miền. Site chia sẻ sẽ có địa chỉ <code>site.tenmien</code>.</p>
+{{img:settings-tunnel.png|Cài đặt, Cloudflare Tunnel}}` } },
 
   { slug: "portable", group: "features",
     en: { title: "Portable", desc: "All data in one folder.", body: `

@@ -24,25 +24,29 @@
   </div>
 </div></header>
 <div class="wrap-d docs">
-  <aside id="side" class="side" aria-label="Documentation"><div class="side-g"><p class="side-h"><span class="lang-en">Getting started</span><span class="lang-vi">Bắt đầu</span></p><a href="/docs"><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a href="/docs/install"><span class="lang-en">Installation</span><span class="lang-vi">Cài đặt</span></a><a href="/docs/quick-start"><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a><a href="/docs/operations"><span class="lang-en">Basic usage</span><span class="lang-vi">Sử dụng cơ bản</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Features</span><span class="lang-vi">Tính năng</span></p><a href="/docs/pretty-urls"><span class="lang-en">Pretty URLs (.test)</span><span class="lang-vi">URL đẹp (.test)</span></a><a href="/docs/https"><span class="lang-en">Auto SSL (HTTPS)</span><span class="lang-vi">SSL tự động (HTTPS)</span></a><a href="/docs/php"><span class="lang-en">PHP versions</span><span class="lang-vi">Phiên bản PHP</span></a><a href="/docs/database"><span class="lang-en">Databases</span><span class="lang-vi">Cơ sở dữ liệu</span></a><a href="/docs/mail"><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a href="/docs/ports-logs" aria-current="page"><span class="lang-en">Ports & logs</span><span class="lang-vi">Cổng & log</span></a><a href="/docs/portable"><span class="lang-en">Portable</span><span class="lang-vi">Di động</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Help</span><span class="lang-vi">Hỗ trợ</span></p><a href="/docs/faq"><span class="lang-en">FAQ</span><span class="lang-vi">Câu hỏi thường gặp</span></a></div></aside>
+  <aside id="side" class="side" aria-label="Documentation"><div class="side-g"><p class="side-h"><span class="lang-en">Getting started</span><span class="lang-vi">Bắt đầu</span></p><a href="/docs"><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a href="/docs/install"><span class="lang-en">Installation</span><span class="lang-vi">Cài đặt</span></a><a href="/docs/quick-start"><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a><a href="/docs/operations"><span class="lang-en">Basic usage</span><span class="lang-vi">Sử dụng cơ bản</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Features</span><span class="lang-vi">Tính năng</span></p><a href="/docs/pretty-urls"><span class="lang-en">Pretty URLs (.test)</span><span class="lang-vi">URL đẹp (.test)</span></a><a href="/docs/https"><span class="lang-en">Auto SSL (HTTPS)</span><span class="lang-vi">SSL tự động (HTTPS)</span></a><a href="/docs/php"><span class="lang-en">PHP versions</span><span class="lang-vi">Phiên bản PHP</span></a><a href="/docs/database"><span class="lang-en">Databases</span><span class="lang-vi">Cơ sở dữ liệu</span></a><a href="/docs/mail"><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a href="/docs/ports-logs" aria-current="page"><span class="lang-en">Ports & logs</span><span class="lang-vi">Cổng & log</span></a><a href="/docs/share"><span class="lang-en">Share a site</span><span class="lang-vi">Chia sẻ site</span></a><a href="/docs/portable"><span class="lang-en">Portable</span><span class="lang-vi">Di động</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Help</span><span class="lang-vi">Hỗ trợ</span></p><a href="/docs/faq"><span class="lang-en">FAQ</span><span class="lang-vi">Câu hỏi thường gặp</span></a></div></aside>
   <main id="doc" class="doc">
     <article class="lang-en">
 <h1>Ports &amp; logs</h1>
 <h2>Port conflicts</h2>
-<p>When a port such as 80, 443 or 3306 is already taken, Wagon R tells you which process and PID holds it, so you know what to close.</p>
-
+<p>When a port such as 80, 443 or 3306 is already taken, Wagon R shows the program, its PID and its path. Open its folder, or click <b>Kill</b> (it asks for confirmation first).</p>
+<figure class="shot"><img src="/assets/docs/port-conflict.png" alt="Port conflict showing process and PID" loading="lazy"></figure>
+<p>Ports inside ranges Windows reserves for Hyper-V or WSL are detected too, with a <b>Release reserved ports (admin)</b> button. <b>Tools → Ports</b> lists every listening port.</p>
+<figure class="shot"><img src="/assets/docs/tools-ports.png" alt="Tools, Ports in use" loading="lazy"></figure>
 <h2>Live log viewer</h2>
 <p>Follow service logs live inside the app while you debug.</p>
-</article>
+<figure class="shot"><img src="/assets/docs/logs.png" alt="Live log viewer" loading="lazy"></figure></article>
     <article class="lang-vi">
 <h1>Cổng &amp; log</h1>
 <h2>Xung đột cổng</h2>
-<p>Khi một cổng như 80, 443 hay 3306 đã bị chiếm, Wagon R cho biết tiến trình và PID nào đang giữ, để bạn biết cần tắt gì.</p>
-
+<p>Khi một cổng như 80, 443 hay 3306 đã bị chiếm, Wagon R hiện chương trình, PID và đường dẫn của nó. Mở thư mục của nó, hoặc bấm <b>Kill</b> (có hỏi xác nhận trước).</p>
+<figure class="shot"><img src="/assets/docs/port-conflict.png" alt="Xung đột cổng hiện tiến trình và PID" loading="lazy"></figure>
+<p>Cổng nằm trong dải Windows giữ cho Hyper-V hoặc WSL cũng được phát hiện, kèm nút <b>Release reserved ports (admin)</b>. <b>Tools → Ports</b> liệt kê mọi cổng đang lắng nghe.</p>
+<figure class="shot"><img src="/assets/docs/tools-ports.png" alt="Tools, các cổng đang dùng" loading="lazy"></figure>
 <h2>Xem log trực tiếp</h2>
 <p>Theo dõi log dịch vụ trực tiếp trong app khi debug.</p>
-</article>
-    <nav class="pager" aria-label="Pages"><a class="pn prev" href="/docs/mail"><small><span class="lang-en">← Previous</span><span class="lang-vi">← Trước</span></small><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a class="pn next" href="/docs/portable"><small><span class="lang-en">Next →</span><span class="lang-vi">Tiếp →</span></small><span class="lang-en">Portable</span><span class="lang-vi">Di động</span></a></nav>
+<figure class="shot"><img src="/assets/docs/logs.png" alt="Trình xem log trực tiếp" loading="lazy"></figure></article>
+    <nav class="pager" aria-label="Pages"><a class="pn prev" href="/docs/mail"><small><span class="lang-en">← Previous</span><span class="lang-vi">← Trước</span></small><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a class="pn next" href="/docs/share"><small><span class="lang-en">Next →</span><span class="lang-vi">Tiếp →</span></small><span class="lang-en">Share a site</span><span class="lang-vi">Chia sẻ site</span></a></nav>
     <p class="edit"><a href="https://github.com/leotrinh/wagon-r/issues/new" rel="noopener"><span class="lang-en">Something wrong or missing? Open an issue</span><span class="lang-vi">Thiếu hoặc sai? Mở issue</span></a></p>
   </main>
 </div>

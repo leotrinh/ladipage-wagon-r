@@ -24,18 +24,22 @@
   </div>
 </div></header>
 <div class="wrap-d docs">
-  <aside id="side" class="side" aria-label="Documentation"><div class="side-g"><p class="side-h"><span class="lang-en">Getting started</span><span class="lang-vi">Bắt đầu</span></p><a href="/docs"><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a href="/docs/install"><span class="lang-en">Installation</span><span class="lang-vi">Cài đặt</span></a><a href="/docs/quick-start"><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a><a href="/docs/operations" aria-current="page"><span class="lang-en">Basic usage</span><span class="lang-vi">Sử dụng cơ bản</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Features</span><span class="lang-vi">Tính năng</span></p><a href="/docs/pretty-urls"><span class="lang-en">Pretty URLs (.test)</span><span class="lang-vi">URL đẹp (.test)</span></a><a href="/docs/https"><span class="lang-en">Auto SSL (HTTPS)</span><span class="lang-vi">SSL tự động (HTTPS)</span></a><a href="/docs/php"><span class="lang-en">PHP versions</span><span class="lang-vi">Phiên bản PHP</span></a><a href="/docs/database"><span class="lang-en">Databases</span><span class="lang-vi">Cơ sở dữ liệu</span></a><a href="/docs/mail"><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a href="/docs/ports-logs"><span class="lang-en">Ports & logs</span><span class="lang-vi">Cổng & log</span></a><a href="/docs/portable"><span class="lang-en">Portable</span><span class="lang-vi">Di động</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Help</span><span class="lang-vi">Hỗ trợ</span></p><a href="/docs/faq"><span class="lang-en">FAQ</span><span class="lang-vi">Câu hỏi thường gặp</span></a></div></aside>
+  <aside id="side" class="side" aria-label="Documentation"><div class="side-g"><p class="side-h"><span class="lang-en">Getting started</span><span class="lang-vi">Bắt đầu</span></p><a href="/docs"><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a href="/docs/install"><span class="lang-en">Installation</span><span class="lang-vi">Cài đặt</span></a><a href="/docs/quick-start"><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a><a href="/docs/operations" aria-current="page"><span class="lang-en">Basic usage</span><span class="lang-vi">Sử dụng cơ bản</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Features</span><span class="lang-vi">Tính năng</span></p><a href="/docs/pretty-urls"><span class="lang-en">Pretty URLs (.test)</span><span class="lang-vi">URL đẹp (.test)</span></a><a href="/docs/https"><span class="lang-en">Auto SSL (HTTPS)</span><span class="lang-vi">SSL tự động (HTTPS)</span></a><a href="/docs/php"><span class="lang-en">PHP versions</span><span class="lang-vi">Phiên bản PHP</span></a><a href="/docs/database"><span class="lang-en">Databases</span><span class="lang-vi">Cơ sở dữ liệu</span></a><a href="/docs/mail"><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a href="/docs/ports-logs"><span class="lang-en">Ports & logs</span><span class="lang-vi">Cổng & log</span></a><a href="/docs/share"><span class="lang-en">Share a site</span><span class="lang-vi">Chia sẻ site</span></a><a href="/docs/portable"><span class="lang-en">Portable</span><span class="lang-vi">Di động</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Help</span><span class="lang-vi">Hỗ trợ</span></p><a href="/docs/faq"><span class="lang-en">FAQ</span><span class="lang-vi">Câu hỏi thường gặp</span></a></div></aside>
   <main id="doc" class="doc">
     <article class="lang-en">
 <h1>Basic usage</h1>
+<h2>The window</h2>
+<p>The sidebar has six tabs: <b>Services</b>, <b>Sites</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> and <b>Downloads</b>. At the bottom are the theme toggle, the EN/VI switch, <b>Settings</b> and <b>About</b>.</p>
 <h2>Start and stop</h2>
-<p>Each service has its own start, stop and restart. <b>Start All</b> brings up the whole stack in one click. The same controls are in the tray menu, so you can close the window and keep working.</p>
-
-<h2>Autostart</h2>
-<p>Turn on autostart to launch Wagon R with Windows.</p>
+<p>On <b>Services</b>, each row has a version dropdown and <b>Start</b> / <b>Stop</b> / <b>Restart</b>. <b>Start All</b> starts Apache, PHP and MySQL by default; once they all run it is replaced by the red <b>Stop All</b>.</p>
+<figure class="shot"><img src="/assets/docs/main-window.png" alt="Services tab with Stop All" loading="lazy"></figure>
+<h2>Tray menu</h2>
+<p>Close the window and Wagon R keeps running in the tray. The tray menu opens the window, controls the services and has <b>About Wagon R</b> and <b>Quit</b>. Only one Wagon R runs at a time: launching it again brings the open window to the front.</p>
+<h2>Settings</h2>
+<p><b>Settings</b> is a full page with <b>General</b> (autostart and more), <b>Ports</b> and <b>Cloudflare Tunnel</b>. Press <b>Back to app</b> or <kbd>Esc</kbd> to return.</p>
+<figure class="shot"><img src="/assets/docs/settings.png" alt="Settings, General" loading="lazy"></figure>
 <h2>Theme and language</h2>
 <p>Switch between light and dark in one click. The interface is available in English and Vietnamese.</p>
-
 <h2>Tips</h2>
 <ul>
 <li>If a service will not start, check <a href="/docs/ports-logs">port conflicts and logs</a> first.</li>
@@ -43,14 +47,18 @@
 </ul></article>
     <article class="lang-vi">
 <h1>Sử dụng cơ bản</h1>
+<h2>Cửa sổ</h2>
+<p>Thanh bên có sáu tab: <b>Services</b>, <b>Sites</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> và <b>Downloads</b>. Phía dưới là nút đổi giao diện, nút EN/VI, <b>Settings</b> và <b>About</b>.</p>
 <h2>Bật và tắt</h2>
-<p>Mỗi dịch vụ có nút bật, tắt, khởi động lại riêng. <b>Start All</b> bật cả stack bằng một cú nhấp. Các nút này cũng có trong menu khay, nên có thể đóng cửa sổ mà vẫn làm việc.</p>
-
-<h2>Tự khởi động</h2>
-<p>Bật autostart để Wagon R chạy cùng Windows.</p>
+<p>Ở <b>Services</b>, mỗi dòng có ô chọn phiên bản và nút <b>Start</b> / <b>Stop</b> / <b>Restart</b>. <b>Start All</b> mặc định bật Apache, PHP và MySQL; khi tất cả đã chạy, nút đổi thành <b>Stop All</b> màu đỏ.</p>
+<figure class="shot"><img src="/assets/docs/main-window.png" alt="Tab Services với nút Stop All" loading="lazy"></figure>
+<h2>Menu khay</h2>
+<p>Đóng cửa sổ thì Wagon R vẫn chạy dưới khay. Menu khay mở lại cửa sổ, điều khiển dịch vụ, có <b>About Wagon R</b> và <b>Quit</b>. Mỗi lúc chỉ chạy một Wagon R: mở lần nữa sẽ đưa cửa sổ đang mở lên trước.</p>
+<h2>Cài đặt</h2>
+<p><b>Settings</b> là một trang riêng gồm <b>General</b> (tự khởi động…), <b>Ports</b> và <b>Cloudflare Tunnel</b>. Bấm <b>Back to app</b> hoặc <kbd>Esc</kbd> để quay lại.</p>
+<figure class="shot"><img src="/assets/docs/settings.png" alt="Cài đặt, General" loading="lazy"></figure>
 <h2>Giao diện và ngôn ngữ</h2>
 <p>Đổi sáng/tối bằng một cú nhấp. Giao diện có tiếng Anh và tiếng Việt.</p>
-
 <h2>Mẹo</h2>
 <ul>
 <li>Dịch vụ không chạy? Xem <a href="/docs/ports-logs">xung đột cổng và log</a> trước.</li>

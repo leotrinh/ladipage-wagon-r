@@ -24,16 +24,17 @@
   </div>
 </div></header>
 <div class="wrap-d docs">
-  <aside id="side" class="side" aria-label="Documentation"><div class="side-g"><p class="side-h"><span class="lang-en">Getting started</span><span class="lang-vi">Bắt đầu</span></p><a href="/docs"><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a href="/docs/install" aria-current="page"><span class="lang-en">Installation</span><span class="lang-vi">Cài đặt</span></a><a href="/docs/quick-start"><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a><a href="/docs/operations"><span class="lang-en">Basic usage</span><span class="lang-vi">Sử dụng cơ bản</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Features</span><span class="lang-vi">Tính năng</span></p><a href="/docs/pretty-urls"><span class="lang-en">Pretty URLs (.test)</span><span class="lang-vi">URL đẹp (.test)</span></a><a href="/docs/https"><span class="lang-en">Auto SSL (HTTPS)</span><span class="lang-vi">SSL tự động (HTTPS)</span></a><a href="/docs/php"><span class="lang-en">PHP versions</span><span class="lang-vi">Phiên bản PHP</span></a><a href="/docs/database"><span class="lang-en">Databases</span><span class="lang-vi">Cơ sở dữ liệu</span></a><a href="/docs/mail"><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a href="/docs/ports-logs"><span class="lang-en">Ports & logs</span><span class="lang-vi">Cổng & log</span></a><a href="/docs/portable"><span class="lang-en">Portable</span><span class="lang-vi">Di động</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Help</span><span class="lang-vi">Hỗ trợ</span></p><a href="/docs/faq"><span class="lang-en">FAQ</span><span class="lang-vi">Câu hỏi thường gặp</span></a></div></aside>
+  <aside id="side" class="side" aria-label="Documentation"><div class="side-g"><p class="side-h"><span class="lang-en">Getting started</span><span class="lang-vi">Bắt đầu</span></p><a href="/docs"><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a href="/docs/install" aria-current="page"><span class="lang-en">Installation</span><span class="lang-vi">Cài đặt</span></a><a href="/docs/quick-start"><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a><a href="/docs/operations"><span class="lang-en">Basic usage</span><span class="lang-vi">Sử dụng cơ bản</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Features</span><span class="lang-vi">Tính năng</span></p><a href="/docs/pretty-urls"><span class="lang-en">Pretty URLs (.test)</span><span class="lang-vi">URL đẹp (.test)</span></a><a href="/docs/https"><span class="lang-en">Auto SSL (HTTPS)</span><span class="lang-vi">SSL tự động (HTTPS)</span></a><a href="/docs/php"><span class="lang-en">PHP versions</span><span class="lang-vi">Phiên bản PHP</span></a><a href="/docs/database"><span class="lang-en">Databases</span><span class="lang-vi">Cơ sở dữ liệu</span></a><a href="/docs/mail"><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a href="/docs/ports-logs"><span class="lang-en">Ports & logs</span><span class="lang-vi">Cổng & log</span></a><a href="/docs/share"><span class="lang-en">Share a site</span><span class="lang-vi">Chia sẻ site</span></a><a href="/docs/portable"><span class="lang-en">Portable</span><span class="lang-vi">Di động</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Help</span><span class="lang-vi">Hỗ trợ</span></p><a href="/docs/faq"><span class="lang-en">FAQ</span><span class="lang-vi">Câu hỏi thường gặp</span></a></div></aside>
   <main id="doc" class="doc">
     <article class="lang-en">
 <h1>Installation</h1>
 <ol class="steps">
 <li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.1.0_x64-setup.exe</code>, about 2.8 MB).</li>
-<li><b>Run it</b> and choose an install folder. All data — server builds, sites, databases — lives in this folder, so pick a drive with space.</li>
-<li><b>Open Wagon R</b> and click <b>Install stack</b>. Pick the versions you want; Wagon R downloads the official builds.</li>
+<li><b>Run it</b> and choose an install folder, for example <code>D:\WagonR</code>. All data — server builds, sites, databases, logs — lives in this folder, so pick a drive with space. If you keep the per-user default, Wagon R uses <code>%USERPROFILE%\WagonR</code>.</li>
+<li><b>Open Wagon R</b> and click <b>Install stack</b>, or pick versions yourself in the <b>Downloads</b> tab. Wagon R downloads the official builds.</li>
 </ol>
-
+<p>The folder holds <code>bin</code>, <code>data</code>, <code>etc</code>, <code>logs</code> and <code>www</code>. Your projects go in <code>www</code>.</p>
+<figure class="shot"><img src="/assets/docs/install-stack.png" alt="Install stack with version choices" loading="lazy"></figure>
 <h2>What can be installed</h2>
 <table><thead><tr><th>Service</th><th>Versions</th></tr></thead><tbody>
 <tr><td>Apache</td><td>official build</td></tr>
@@ -44,16 +45,27 @@
 <tr><td>Mailpit</td><td>official build</td></tr>
 </tbody></table>
 <p class="note">Windows may ask for permission when Wagon R updates the hosts file or trusts the local HTTPS certificate. That is expected.</p>
+<h2>Default ports</h2>
+<table><thead><tr><th>Service</th><th>Port</th></tr></thead><tbody>
+<tr><td>Apache</td><td><code>80</code>, HTTPS <code>443</code></td></tr>
+<tr><td>Nginx</td><td><code>8080</code>, HTTPS <code>8443</code></td></tr>
+<tr><td>MySQL</td><td><code>3306</code></td></tr>
+<tr><td>PHP FastCGI</td><td><code>9071</code></td></tr>
+<tr><td>Redis</td><td><code>6379</code></td></tr>
+<tr><td>Mailpit</td><td>SMTP <code>1025</code>, web UI <code>8025</code></td></tr>
+</tbody></table>
+<p>Change them in <b>Settings → Ports</b>.</p>
 <h2>Moving or uninstalling</h2>
-<p>Because everything is in the install folder, the setup is portable. To remove Wagon R, uninstall it from Windows Settings; back up your sites and databases in the install folder first if you want to keep them.</p></article>
+<p>Because everything is in the install folder, the setup is portable. Uninstalling Wagon R keeps your data folder, so your sites and databases stay where they are.</p></article>
     <article class="lang-vi">
 <h1>Cài đặt</h1>
 <ol class="steps">
 <li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.1.0_x64-setup.exe</code>, khoảng 2.8 MB).</li>
-<li><b>Chạy</b> và chọn thư mục cài. Mọi dữ liệu — bản server, site, database — nằm trong thư mục này, nên chọn ổ còn nhiều chỗ.</li>
-<li><b>Mở Wagon R</b> và bấm <b>Install stack</b>. Chọn phiên bản cần dùng; Wagon R tải bản chính thức về.</li>
+<li><b>Chạy</b> và chọn thư mục cài, ví dụ <code>D:\WagonR</code>. Mọi dữ liệu — bản server, site, database, log — nằm trong thư mục này, nên chọn ổ còn nhiều chỗ. Nếu giữ mặc định cài theo người dùng, Wagon R dùng <code>%USERPROFILE%\WagonR</code>.</li>
+<li><b>Mở Wagon R</b> và bấm <b>Install stack</b>, hoặc tự chọn phiên bản trong tab <b>Downloads</b>. Wagon R tải bản chính thức về.</li>
 </ol>
-
+<p>Thư mục gồm <code>bin</code>, <code>data</code>, <code>etc</code>, <code>logs</code> và <code>www</code>. Dự án của bạn đặt trong <code>www</code>.</p>
+<figure class="shot"><img src="/assets/docs/install-stack.png" alt="Install stack với các lựa chọn phiên bản" loading="lazy"></figure>
 <h2>Có thể cài những gì</h2>
 <table><thead><tr><th>Dịch vụ</th><th>Phiên bản</th></tr></thead><tbody>
 <tr><td>Apache</td><td>bản chính thức</td></tr>
@@ -64,8 +76,18 @@
 <tr><td>Mailpit</td><td>bản chính thức</td></tr>
 </tbody></table>
 <p class="note">Windows có thể hỏi quyền khi Wagon R cập nhật file hosts hoặc tin cậy chứng chỉ HTTPS local. Đó là bình thường.</p>
+<h2>Cổng mặc định</h2>
+<table><thead><tr><th>Dịch vụ</th><th>Cổng</th></tr></thead><tbody>
+<tr><td>Apache</td><td><code>80</code>, HTTPS <code>443</code></td></tr>
+<tr><td>Nginx</td><td><code>8080</code>, HTTPS <code>8443</code></td></tr>
+<tr><td>MySQL</td><td><code>3306</code></td></tr>
+<tr><td>PHP FastCGI</td><td><code>9071</code></td></tr>
+<tr><td>Redis</td><td><code>6379</code></td></tr>
+<tr><td>Mailpit</td><td>SMTP <code>1025</code>, giao diện web <code>8025</code></td></tr>
+</tbody></table>
+<p>Đổi trong <b>Settings → Ports</b>.</p>
 <h2>Di chuyển hoặc gỡ cài đặt</h2>
-<p>Vì mọi thứ nằm trong thư mục cài nên bộ cài di động được. Muốn gỡ, gỡ Wagon R trong Windows Settings; nếu cần giữ site và database thì sao lưu thư mục cài trước.</p></article>
+<p>Vì mọi thứ nằm trong thư mục cài nên bộ cài di động được. Gỡ Wagon R vẫn giữ lại thư mục dữ liệu, nên site và database còn nguyên.</p></article>
     <nav class="pager" aria-label="Pages"><a class="pn prev" href="/docs"><small><span class="lang-en">← Previous</span><span class="lang-vi">← Trước</span></small><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a class="pn next" href="/docs/quick-start"><small><span class="lang-en">Next →</span><span class="lang-vi">Tiếp →</span></small><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a></nav>
     <p class="edit"><a href="https://github.com/leotrinh/wagon-r/issues/new" rel="noopener"><span class="lang-en">Something wrong or missing? Open an issue</span><span class="lang-vi">Thiếu hoặc sai? Mở issue</span></a></p>
   </main>
