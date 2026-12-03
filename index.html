@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wagon R — Local stack, zero drag</title>
+<meta name="description" content="Wagon R: a free, open-source (MIT) local web dev stack for Windows. Apache, Nginx, PHP, MySQL, Redis, Mailpit — one click.">
+<meta property="og:title" content="Wagon R — Local stack, zero drag">
+<meta property="og:description" content="Free, open-source local web dev stack for Windows. Built with Rust + Tauri.">
+<meta property="og:image" content="https://wagonr.tinhtd.info/assets/logo.png">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script async src="https://crm.sutubeo.io.vn/tracking/web/client.js" data-tracking-id="LEO_U58W34A8"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="28" height="28"><span>Wagon R</span></a>
+    <nav aria-label="Primary"><a href="#features" data-i18n="nav.features">Features</a><a href="#privacy" data-i18n="nav.privacy">Privacy</a><a href="#contact" data-i18n="nav.contact">Contact</a></nav>
+    <div class="nav-act">
+      <button class="icon-btn" id="langBtn" aria-label="Switch language">VI</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle light/dark theme">◐</button>
+      <a class="btn btn-ghost sm" href="https://github.com/leotrinh/wagon-r" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="reveal">
+      <p class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">Free · Open source (MIT) · Windows</span></p>
+      <h1 data-i18n="hero.title">Local stack, <em>zero drag.</em></h1>
+      <p class="lead" data-i18n="hero.lead">Wagon R is a self-contained local web dev stack for Windows. Apache, Nginx, PHP, MySQL, Redis and Mailpit — installed, started and wired up in one click.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://github.com/leotrinh/wagon-r/releases" rel="noopener"><span data-i18n="hero.download">Download for Windows</span></a>
+        <a class="btn btn-ghost" href="https://github.com/leotrinh/wagon-r" rel="noopener" data-i18n="hero.source">View source</a>
+      </div>
+      <p class="meta mono">Wagon R_0.1.0_x64-setup.exe · ~2.8 MB · Rust + Tauri v2 + React</p>
+    </div>
+    <div class="win reveal" aria-hidden="true">
+      <div class="win-bar"><i></i><i></i><i></i><span>Wagon R</span></div>
+      <ul class="svc">
+        <li><b class="on"></b>Apache<span class="mono">:80 · :443</span></li>
+        <li><b class="on"></b>PHP 8.3 <small>FastCGI</small><span class="mono">:9000</span></li>
+        <li><b class="on"></b>MySQL 8.4<span class="mono">:3306</span></li>
+        <li><b class="on"></b>Redis<span class="mono">:6379</span></li>
+        <li><b class="warn"></b>Nginx<span class="mono warn-t">:80 in use · httpd.exe PID 4120</span></li>
+        <li><b class="on"></b>Mailpit<span class="mono">:8025</span></li>
+      </ul>
+      <div class="sites mono"><span>https://blog.test</span><span>https://shop.test</span><span>http://api.test</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="sec">
+  <div class="wrap">
+    <h2 class="reveal" data-i18n="f.title">Everything a PHP project needs. Nothing it doesn't.</h2>
+    <div class="grid">
+      <article class="card reveal"><h3 data-i18n="f1.t">One-click install</h3><p data-i18n="f1.d">Downloads official builds of Apache, PHP 7.4 / 8.2 / 8.3, MySQL 8.0 / 8.4, Nginx, Redis and Mailpit.</p></article>
+      <article class="card reveal"><h3 data-i18n="f2.t">Start All, from anywhere</h3><p data-i18n="f2.d">Start, stop and restart each service — or everything — from the window or the tray menu. Autostart optional.</p></article>
+      <article class="card reveal"><h3 data-i18n="f3.t">Automatic .test domains</h3><p data-i18n="f3.d">Every folder becomes <code>folder.test</code> with vhosts and hosts file kept in sync.</p></article>
+      <article class="card reveal"><h3 data-i18n="f4.t">HTTPS in one click</h3><p data-i18n="f4.d">Trusted local certificates via mkcert. No browser warnings.</p></article>
+      <article class="card reveal"><h3 data-i18n="f5.t">Port conflicts, explained</h3><p data-i18n="f5.d">See which process and PID holds a port before it ruins your afternoon. Live log viewer included.</p></article>
+      <article class="card reveal"><h3 data-i18n="f6.t">New site wizard</h3><p data-i18n="f6.d">PHP, HTML, WordPress or Laravel — with an optional database created for you.</p></article>
+      <article class="card reveal"><h3 data-i18n="f7.t">Mail and databases built in</h3><p data-i18n="f7.d">PHP mail() is caught by Mailpit. Open any site's database in the built-in Adminer manager.</p></article>
+      <article class="card reveal"><h3 data-i18n="f8.t">Portable by design</h3><p data-i18n="f8.d">All data lives in the folder you install to. Import MySQL data from another stack — it is only copied, never moved.</p></article>
+      <article class="card reveal"><h3 data-i18n="f9.t">Light, dark, EN, VI</h3><p data-i18n="f9.d">Switch theme in one click. Interface in English and Vietnamese.</p></article>
+    </div>
+    <div class="soon reveal"><span class="tag" data-i18n="soon.tag">In progress</span><p data-i18n="soon.d">Full php.ini / my.ini / httpd / nginx editing and a PHP extension manager — ionCube, Xdebug, MongoDB, Redis and more, found and installed automatically.</p></div>
+  </div>
+</section>
+
+<section id="privacy" class="sec alt">
+  <div class="wrap priv reveal">
+    <h2 data-i18n="p.title">Your machine, your business.</h2>
+    <ul class="checks"><li data-i18n="p1">No telemetry</li><li data-i18n="p2">No account</li><li data-i18n="p3">No ads</li><li data-i18n="p4">Goes online only to download server builds</li></ul>
+  </div>
+</section>
+
+<section id="contact" class="sec">
+  <div class="wrap contact">
+    <div class="reveal">
+      <h2 data-i18n="c.title">Contact</h2>
+      <p class="muted" data-i18n="c.lead">Questions, bug reports or ideas — send a note.</p>
+      <div class="support">
+        <p class="muted" data-i18n="c.support">Like Wagon R? Support the work:</p>
+        <a class="dbtn bmc lang-en" href="https://buymeacoffee.com/leotrinh" rel="noopener">☕ Buy me a coffee</a>
+        <a class="dbtn momo lang-vi" href="https://me.momo.vn/2pIou1iyFkuKtGT9TbIy" rel="noopener"><span class="mm">mo<br>mo</span>Ủng hộ qua MoMo</a>
+      </div>
+    </div>
+    <form id="cform" class="form reveal" novalidate>
+      <div class="row2">
+        <div class="field"><label for="f-name"><span data-i18n="c.name">Name</span> *</label><input id="f-name" name="name" type="text" required autocomplete="name"></div>
+        <div class="field"><label for="f-email"><span data-i18n="c.email">Email</span> *</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="f-phone" data-i18n="c.phone">Phone (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="f-product" data-i18n="c.product">Product</label><input id="f-product" name="product" type="text" value="Wagon R"></div>
+      </div>
+      <div class="field"><label for="f-message"><span data-i18n="c.message">Message</span> *</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
+      <button class="btn btn-primary" type="submit" id="f-submit"><span data-i18n="c.send">Send message</span></button>
+      <p id="f-status" class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© Wagon R · MIT · <a href="https://github.com/leotrinh">Leo</a></span>
+    <a href="http://store.tinhtd.info" data-i18n="more">More apps by Leo</a>
+  </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
