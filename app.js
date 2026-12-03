@@ -1,6 +1,6 @@
 (() => {
   const VI = {
-    skip: "Bỏ qua tới nội dung", "nav.features": "Tính năng", "nav.privacy": "Quyền riêng tư", "nav.contact": "Liên hệ",
+    skip: "Bỏ qua tới nội dung", "nav.features": "Tính năng", "nav.privacy": "Quyền riêng tư", "nav.contact": "Liên hệ", "nav.docs": "Tài liệu",
     "hero.eyebrow": "Miễn phí · Mã nguồn mở (MIT) · Windows",
     "hero.title": "Local stack, <em>zero drag.</em>",
     "hero.lead": "Wagon R là bộ công cụ web dev local khép kín cho Windows. Apache, Nginx, PHP, MySQL, Redis và Mailpit — cài, chạy và kết nối chỉ với một cú nhấp.",

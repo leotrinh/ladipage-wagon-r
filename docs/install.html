@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Installation · Wagon R Docs</title>
+<meta name="description" content="Install Wagon R on Windows.">
+<meta name="theme-color" content="#F8FAFB">
+<link rel="icon" href="/assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/docs.css">
+<script async src="https://crm.sutubeo.io.vn/tracking/web/client.js" data-tracking-id="LEO_U58W34A8"></script>
+<script>try{var l=localStorage.getItem("wr-lang")||((navigator.language||"").toLowerCase().startsWith("vi")?"vi":"en");document.documentElement.lang=l;var t=localStorage.getItem("wr-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#doc"><span class="lang-en">Skip to content</span><span class="lang-vi">Bỏ qua tới nội dung</span></a>
+<header class="nav"><div class="wrap-d nav-in">
+  <a class="brand" href="/"><img src="/assets/logo.png" alt="" width="28" height="28"><span>Wagon R</span><span class="docs-tag">Docs</span></a>
+  <button class="icon-btn side-btn" id="sideBtn" aria-controls="side" aria-expanded="false" aria-label="Menu">☰</button>
+  <div class="nav-act">
+    <button class="icon-btn" id="langBtn" aria-label="Switch language">VI</button>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle light/dark theme">◐</button>
+    <a class="btn btn-ghost sm" href="https://github.com/leotrinh/wagon-r" rel="noopener">GitHub</a>
+  </div>
+</div></header>
+<div class="wrap-d docs">
+  <aside id="side" class="side" aria-label="Documentation"><div class="side-g"><p class="side-h"><span class="lang-en">Getting started</span><span class="lang-vi">Bắt đầu</span></p><a href="/docs"><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a href="/docs/install" aria-current="page"><span class="lang-en">Installation</span><span class="lang-vi">Cài đặt</span></a><a href="/docs/quick-start"><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a><a href="/docs/operations"><span class="lang-en">Basic usage</span><span class="lang-vi">Sử dụng cơ bản</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Features</span><span class="lang-vi">Tính năng</span></p><a href="/docs/pretty-urls"><span class="lang-en">Pretty URLs (.test)</span><span class="lang-vi">URL đẹp (.test)</span></a><a href="/docs/https"><span class="lang-en">Auto SSL (HTTPS)</span><span class="lang-vi">SSL tự động (HTTPS)</span></a><a href="/docs/php"><span class="lang-en">PHP versions</span><span class="lang-vi">Phiên bản PHP</span></a><a href="/docs/database"><span class="lang-en">Databases</span><span class="lang-vi">Cơ sở dữ liệu</span></a><a href="/docs/mail"><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a href="/docs/ports-logs"><span class="lang-en">Ports & logs</span><span class="lang-vi">Cổng & log</span></a><a href="/docs/portable"><span class="lang-en">Portable</span><span class="lang-vi">Di động</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Help</span><span class="lang-vi">Hỗ trợ</span></p><a href="/docs/faq"><span class="lang-en">FAQ</span><span class="lang-vi">Câu hỏi thường gặp</span></a></div></aside>
+  <main id="doc" class="doc">
+    <article class="lang-en">
+<h1>Installation</h1>
+<ol class="steps">
+<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.1.0_x64-setup.exe</code>, about 2.8 MB).</li>
+<li><b>Run it</b> and choose an install folder. All data — server builds, sites, databases — lives in this folder, so pick a drive with space.</li>
+<li><b>Open Wagon R</b> and click <b>Install stack</b>. Pick the versions you want; Wagon R downloads the official builds.</li>
+</ol>
+
+<h2>What can be installed</h2>
+<table><thead><tr><th>Service</th><th>Versions</th></tr></thead><tbody>
+<tr><td>Apache</td><td>official build</td></tr>
+<tr><td>Nginx</td><td>official build</td></tr>
+<tr><td>PHP</td><td>7.4, 8.2, 8.3 (FastCGI, shared by Apache and Nginx)</td></tr>
+<tr><td>MySQL</td><td>8.0, 8.4</td></tr>
+<tr><td>Redis</td><td>official build</td></tr>
+<tr><td>Mailpit</td><td>official build</td></tr>
+</tbody></table>
+<p class="note">Windows may ask for permission when Wagon R updates the hosts file or trusts the local HTTPS certificate. That is expected.</p>
+<h2>Moving or uninstalling</h2>
+<p>Because everything is in the install folder, the setup is portable. To remove Wagon R, uninstall it from Windows Settings; back up your sites and databases in the install folder first if you want to keep them.</p></article>
+    <article class="lang-vi">
+<h1>Cài đặt</h1>
+<ol class="steps">
+<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.1.0_x64-setup.exe</code>, khoảng 2.8 MB).</li>
+<li><b>Chạy</b> và chọn thư mục cài. Mọi dữ liệu — bản server, site, database — nằm trong thư mục này, nên chọn ổ còn nhiều chỗ.</li>
+<li><b>Mở Wagon R</b> và bấm <b>Install stack</b>. Chọn phiên bản cần dùng; Wagon R tải bản chính thức về.</li>
+</ol>
+
+<h2>Có thể cài những gì</h2>
+<table><thead><tr><th>Dịch vụ</th><th>Phiên bản</th></tr></thead><tbody>
+<tr><td>Apache</td><td>bản chính thức</td></tr>
+<tr><td>Nginx</td><td>bản chính thức</td></tr>
+<tr><td>PHP</td><td>7.4, 8.2, 8.3 (FastCGI, dùng chung cho Apache và Nginx)</td></tr>
+<tr><td>MySQL</td><td>8.0, 8.4</td></tr>
+<tr><td>Redis</td><td>bản chính thức</td></tr>
+<tr><td>Mailpit</td><td>bản chính thức</td></tr>
+</tbody></table>
+<p class="note">Windows có thể hỏi quyền khi Wagon R cập nhật file hosts hoặc tin cậy chứng chỉ HTTPS local. Đó là bình thường.</p>
+<h2>Di chuyển hoặc gỡ cài đặt</h2>
+<p>Vì mọi thứ nằm trong thư mục cài nên bộ cài di động được. Muốn gỡ, gỡ Wagon R trong Windows Settings; nếu cần giữ site và database thì sao lưu thư mục cài trước.</p></article>
+    <nav class="pager" aria-label="Pages"><a class="pn prev" href="/docs"><small><span class="lang-en">← Previous</span><span class="lang-vi">← Trước</span></small><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a class="pn next" href="/docs/quick-start"><small><span class="lang-en">Next →</span><span class="lang-vi">Tiếp →</span></small><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a></nav>
+    <p class="edit"><a href="https://github.com/leotrinh/wagon-r/issues/new" rel="noopener"><span class="lang-en">Something wrong or missing? Open an issue</span><span class="lang-vi">Thiếu hoặc sai? Mở issue</span></a></p>
+  </main>
+</div>
+<script src="/docs.js" defer></script>
+</body>
+</html>
