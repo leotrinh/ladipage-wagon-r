@@ -9,13 +9,13 @@ export const pages = [
   { slug: "index", group: "start",
     en: { title: "Introduction", desc: "Wagon R documentation: a free, open-source local web dev stack for Windows.", body: `
 <h1>Wagon R documentation</h1>
-<p class="lede">Wagon R is a free, open-source (MIT) local web development stack for Windows. It installs and runs Apache, Nginx, PHP, MySQL, Redis and Mailpit for you, gives every project a <code>.test</code> domain, and keeps everything inside one folder.</p>
+<p class="lede">Wagon R is a free, open-source (MIT) local web development stack for Windows. It installs and runs Apache, Nginx, PHP, MySQL, Redis and Mailpit for you, gives every project a <code>.wgt</code> domain, and keeps everything inside one folder.</p>
 {{img:main-window.png|Wagon R main window with services running}}
 <p>It is self-contained: it downloads official server builds and does not need any other stack installed. It is built with Rust, Tauri v2 and React, so the app itself is small and starts fast.</p>
 <h2>Start here</h2>
 <div class="cards">
 <a href="/docs/install"><b>Installation</b><span>Download, install and set up the stack.</span></a>
-<a href="/docs/quick-start"><b>Your first project</b><span>Create a site and open it at <code>name.test</code>.</span></a>
+<a href="/docs/quick-start"><b>Your first project</b><span>Create a site and open it at <code>name.wgt</code>.</span></a>
 <a href="/docs/operations"><b>Basic usage</b><span>Start, stop, the tray menu and daily tips.</span></a>
 </div>
 <h2>Privacy</h2>
@@ -24,13 +24,13 @@ export const pages = [
 <p>Wagon R is made by <a href="https://github.com/leotrinh">Leo</a>. Source code: <a href="https://github.com/leotrinh/wagon-r">github.com/leotrinh/wagon-r</a>.</p>` },
     vi: { title: "Giới thiệu", body: `
 <h1>Tài liệu Wagon R</h1>
-<p class="lede">Wagon R là bộ công cụ web dev local miễn phí, mã nguồn mở (MIT) cho Windows. Nó cài và chạy Apache, Nginx, PHP, MySQL, Redis và Mailpit cho bạn, cấp cho mỗi dự án một tên miền <code>.test</code>, và giữ mọi thứ trong một thư mục.</p>
+<p class="lede">Wagon R là bộ công cụ web dev local miễn phí, mã nguồn mở (MIT) cho Windows. Nó cài và chạy Apache, Nginx, PHP, MySQL, Redis và Mailpit cho bạn, cấp cho mỗi dự án một tên miền <code>.wgt</code>, và giữ mọi thứ trong một thư mục.</p>
 {{img:main-window.png|Cửa sổ chính Wagon R với các dịch vụ đang chạy}}
 <p>Wagon R khép kín: nó tải bản server chính thức và không cần cài stack nào khác. Ứng dụng viết bằng Rust, Tauri v2 và React nên nhỏ gọn, khởi động nhanh.</p>
 <h2>Bắt đầu từ đây</h2>
 <div class="cards">
 <a href="/docs/install"><b>Cài đặt</b><span>Tải, cài và thiết lập stack.</span></a>
-<a href="/docs/quick-start"><b>Dự án đầu tiên</b><span>Tạo site và mở tại <code>ten.test</code>.</span></a>
+<a href="/docs/quick-start"><b>Dự án đầu tiên</b><span>Tạo site và mở tại <code>ten.wgt</code>.</span></a>
 <a href="/docs/operations"><b>Sử dụng cơ bản</b><span>Bật, tắt, menu khay và mẹo hằng ngày.</span></a>
 </div>
 <h2>Quyền riêng tư</h2>
@@ -42,7 +42,7 @@ export const pages = [
     en: { title: "Installation", desc: "Install Wagon R on Windows.", body: `
 <h1>Installation</h1>
 <ol class="steps">
-<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.2.0_x64-setup.exe</code>).</li>
+<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.3.0_x64-setup.exe</code>).</li>
 <li><b>Run it</b> and choose an install folder you own, for example <code>D:\\WagonR</code>.</li>
 <li><b>Open Wagon R</b> and click <b>Install stack</b>, or pick versions yourself in the <b>Downloads</b> tab. Wagon R downloads the official builds.</li>
 </ol>
@@ -80,7 +80,7 @@ export const pages = [
     vi: { title: "Cài đặt", body: `
 <h1>Cài đặt</h1>
 <ol class="steps">
-<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.2.0_x64-setup.exe</code>).</li>
+<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.3.0_x64-setup.exe</code>).</li>
 <li><b>Chạy</b> và chọn thư mục cài của bạn, ví dụ <code>D:\\WagonR</code>.</li>
 <li><b>Mở Wagon R</b> và bấm <b>Install stack</b>, hoặc tự chọn phiên bản trong tab <b>Downloads</b>. Wagon R tải bản chính thức về.</li>
 </ol>
@@ -122,22 +122,22 @@ export const pages = [
 <ol class="steps">
 <li>Click <b>Start All</b> so the web server, PHP and MySQL are running.</li>
 <li>Click <b>New site</b>. Choose a type — <b>PHP</b>, <b>HTML</b>, <b>WordPress</b> or <b>Laravel</b> — give it a name, and tick the option to create a database if the project needs one.</li>
-<li>Open <code>http://name.test</code> in your browser. Wagon R has already created the virtual host and the hosts-file entry.</li>
+<li>Open <code>http://name.wgt</code> in your browser. Wagon R has already created the virtual host and the hosts-file entry.</li>
 </ol>
 {{img:new-site.png|New site wizard}}
 <h2>Existing projects</h2>
-<p>Any folder in your sites folder becomes <code>folder.test</code> automatically: vhosts and the hosts file are kept in sync. Each site has shortcuts to open its folder and its database.</p>
+<p>Any folder in your sites folder becomes <code>folder.wgt</code> automatically: vhosts and the hosts file are kept in sync. Each site has shortcuts to open its folder and its database.</p>
 <p>Next: <a href="/docs/https">turn on HTTPS</a> for the site.</p>` },
     vi: { title: "Dự án đầu tiên", body: `
 <h1>Dự án đầu tiên</h1>
 <ol class="steps">
 <li>Bấm <b>Start All</b> để web server, PHP và MySQL chạy.</li>
 <li>Bấm <b>New site</b>. Chọn loại — <b>PHP</b>, <b>HTML</b>, <b>WordPress</b> hoặc <b>Laravel</b> — đặt tên, và tick tạo database nếu dự án cần.</li>
-<li>Mở <code>http://ten.test</code> trên trình duyệt. Wagon R đã tạo sẵn virtual host và dòng trong file hosts.</li>
+<li>Mở <code>http://ten.wgt</code> trên trình duyệt. Wagon R đã tạo sẵn virtual host và dòng trong file hosts.</li>
 </ol>
 {{img:new-site.png|Trình tạo site mới}}
 <h2>Dự án có sẵn</h2>
-<p>Mọi thư mục trong thư mục sites tự thành <code>thu-muc.test</code>: vhost và file hosts luôn được đồng bộ. Mỗi site có lối tắt mở thư mục và mở database.</p>
+<p>Mọi thư mục trong thư mục sites tự thành <code>thu-muc.wgt</code>: vhost và file hosts luôn được đồng bộ. Mỗi site có lối tắt mở thư mục và mở database.</p>
 <p>Tiếp theo: <a href="/docs/https">bật HTTPS</a> cho site.</p>` } },
 
   { slug: "operations", group: "start",
@@ -181,25 +181,33 @@ export const pages = [
 </ul>` } },
 
   { slug: "pretty-urls", group: "features",
-    en: { title: "Pretty URLs (.test)", desc: "Automatic .test domains in Wagon R.", body: `
+    en: { title: "Pretty URLs (.wgt)", desc: "Automatic .wgt domains in Wagon R, and how to change the domain.", body: `
 <h1>Pretty URLs</h1>
-<p>Every folder in <code>www</code> inside your Wagon R folder gets its own domain: <code>www\\blog</code> becomes <code>blog.test</code>. Wagon R writes the virtual host and adds the hosts-file entry for you, and removes them when the folder goes away.</p>
-{{img:sites.png|Sites list with .test domains}}
+<p>Every folder in <code>www</code> inside your Wagon R folder gets its own domain: <code>www\\blog</code> becomes <code>blog.wgt</code>. Wagon R writes the virtual host and adds the hosts-file entry for you, and removes them when the folder goes away.</p>
+{{img:sites.png|Sites list with .wgt domains}}
+<h2>Search</h2>
+<p>The search box in <b>Sites</b> finds a site by name, domain, folder or public URL.</p>
+<h2>Change the domain</h2>
+<p>New installs use <code>.wgt</code>. Change it in <b>Settings → General → Local development domain</b>: pick <code>.wgt</code>, <code>.test</code>, <code>.localhost</code> or type your own. <b>Apply to all sites</b> moves every site at once: it rewrites the vhosts, restarts Apache/Nginx, renews the HTTPS certificate, updates the hosts file (Windows asks for admin) and stops public shares. Installs from before v0.3.0 keep their current domain until you change it.</p>
 <p>Works with both Apache and Nginx; PHP runs through FastCGI shared by both.</p>` },
-    vi: { title: "URL đẹp (.test)", body: `
+    vi: { title: "URL đẹp (.wgt)", body: `
 <h1>URL đẹp</h1>
-<p>Mỗi thư mục trong <code>www</code> của thư mục Wagon R có tên miền riêng: <code>www\\blog</code> thành <code>blog.test</code>. Wagon R tự ghi virtual host và thêm dòng vào file hosts, và gỡ đi khi thư mục không còn.</p>
-{{img:sites.png|Danh sách site với tên miền .test}}
+<p>Mỗi thư mục trong <code>www</code> của thư mục Wagon R có tên miền riêng: <code>www\\blog</code> thành <code>blog.wgt</code>. Wagon R tự ghi virtual host và thêm dòng vào file hosts, và gỡ đi khi thư mục không còn.</p>
+{{img:sites.png|Danh sách site với tên miền .wgt}}
+<h2>Tìm kiếm</h2>
+<p>Ô tìm kiếm trong <b>Sites</b> tìm site theo tên, tên miền, thư mục hoặc URL công khai.</p>
+<h2>Đổi tên miền</h2>
+<p>Bản cài mới dùng <code>.wgt</code>. Đổi trong <b>Settings → General → Local development domain</b>: chọn <code>.wgt</code>, <code>.test</code>, <code>.localhost</code> hoặc tự nhập. <b>Apply to all sites</b> chuyển mọi site cùng lúc: ghi lại vhost, khởi động lại Apache/Nginx, cấp lại chứng chỉ HTTPS, cập nhật file hosts (Windows hỏi quyền admin) và dừng các chia sẻ công khai. Bản cài từ trước v0.3.0 giữ tên miền cũ cho tới khi bạn đổi.</p>
 <p>Chạy được với cả Apache và Nginx; PHP chạy qua FastCGI dùng chung.</p>` } },
 
   { slug: "https", group: "features",
     en: { title: "Auto SSL (HTTPS)", desc: "One-click HTTPS for local sites with mkcert.", body: `
 <h1>Auto SSL</h1>
-<p>Turn on HTTPS for a site in one click and open <code>https://name.test</code> without browser warnings. Wagon R uses <a href="https://github.com/FiloSottile/mkcert">mkcert</a> to create a local certificate authority that your machine trusts.</p>
+<p>Turn on HTTPS for a site in one click and open <code>https://name.wgt</code> without browser warnings. Wagon R uses <a href="https://github.com/FiloSottile/mkcert">mkcert</a> to create a local certificate authority that your machine trusts.</p>
 <p class="note">The first time, Windows asks you to trust the local certificate authority. Accept it once.</p>` },
     vi: { title: "SSL tự động (HTTPS)", body: `
 <h1>SSL tự động</h1>
-<p>Bật HTTPS cho site bằng một cú nhấp và mở <code>https://ten.test</code> mà không bị trình duyệt cảnh báo. Wagon R dùng <a href="https://github.com/FiloSottile/mkcert">mkcert</a> tạo một CA local được máy bạn tin cậy.</p>
+<p>Bật HTTPS cho site bằng một cú nhấp và mở <code>https://ten.wgt</code> mà không bị trình duyệt cảnh báo. Wagon R dùng <a href="https://github.com/FiloSottile/mkcert">mkcert</a> tạo một CA local được máy bạn tin cậy.</p>
 <p class="note">Lần đầu, Windows sẽ hỏi có tin cậy CA local không. Đồng ý một lần là xong.</p>` } },
 
   { slug: "php", group: "features",
@@ -234,7 +242,13 @@ export const pages = [
 <h2>Import from another stack</h2>
 <p>Wagon R can import MySQL data from another local stack. The data is <b>copied</b>; the original stays untouched.</p>
 <h2>Redis</h2>
-<p>Redis is available as a service you start and stop like the others.</p>` },
+<p>Redis is available as a service you start and stop like the others.</p>
+<h2>Import from Laragon or another MySQL</h2>
+<p>Open <b>Tools → Import databases from Laragon / another MySQL</b>. Two ways:</p>
+<ul>
+<li><b>Live dump</b> — Laragon is detected automatically. Enter host, port, user and password, click <b>Load databases</b>, tick the ones you want and <b>Import</b>. Databases that already exist are skipped unless you tick <b>Replace</b> (it asks you to confirm). The source is only read: Wagon R never starts or stops it.</li>
+<li><b>Copy the data folder</b> — Wagon R finds Laragon's MySQL data folder. Stop Laragon's MySQL first.</li>
+</ul>` },
     vi: { title: "Cơ sở dữ liệu", body: `
 <h1>Cơ sở dữ liệu</h1>
 <p>MySQL 8.0 hoặc 8.4 chạy cùng các site. Trình tạo site mới có thể tạo sẵn database cho dự án.</p>
@@ -244,7 +258,13 @@ export const pages = [
 <h2>Nhập từ stack khác</h2>
 <p>Wagon R nhập được dữ liệu MySQL từ stack local khác. Dữ liệu được <b>sao chép</b>; bản gốc giữ nguyên.</p>
 <h2>Redis</h2>
-<p>Redis là một dịch vụ, bật tắt như các dịch vụ khác.</p>` } },
+<p>Redis là một dịch vụ, bật tắt như các dịch vụ khác.</p>
+<h2>Nhập từ Laragon hoặc MySQL khác</h2>
+<p>Mở <b>Tools → Import databases from Laragon / another MySQL</b>. Có hai cách:</p>
+<ul>
+<li><b>Dump trực tiếp</b> — Laragon được tự nhận ra. Nhập host, port, user, mật khẩu, bấm <b>Load databases</b>, tick các database cần lấy rồi <b>Import</b>. Database đã có sẽ được bỏ qua, trừ khi tick <b>Replace</b> (có hỏi xác nhận). Nguồn chỉ được đọc: Wagon R không bao giờ bật hay tắt nó.</li>
+<li><b>Sao chép thư mục dữ liệu</b> — Wagon R tìm thư mục dữ liệu MySQL của Laragon. Cần tắt MySQL của Laragon trước.</li>
+</ul>` } },
 
   { slug: "mail", group: "features",
     en: { title: "Mailpit", desc: "Catch every email sent from PHP.", body: `
@@ -282,6 +302,7 @@ export const pages = [
     en: { title: "Share a site", desc: "Share a local site on the internet with Cloudflare Tunnel.", body: `
 <h1>Share a site</h1>
 <p>Click the cloud button on a site row in <b>Sites</b> to get a public <code>https://….trycloudflare.com</code> address through a Cloudflare quick tunnel. No account needed — handy for showing work to a client or testing webhooks.</p>
+<p>Wagon R first asks <i>Make this site public?</i>. Once shared, the public URL is shown under the site's domain.</p>
 {{img:sites-share-tunnel.png|A site shared through a Cloudflare quick tunnel}}
 <h2>Your own domain</h2>
 <p>In <b>Settings → Cloudflare Tunnel</b>, enter a tunnel token, an API token and your domain. Shared sites then get <code>site.yourdomain</code>.</p>
@@ -289,6 +310,7 @@ export const pages = [
     vi: { title: "Chia sẻ site", body: `
 <h1>Chia sẻ site</h1>
 <p>Bấm nút đám mây trên dòng site ở <b>Sites</b> để có địa chỉ công khai <code>https://….trycloudflare.com</code> qua Cloudflare quick tunnel. Không cần tài khoản — tiện cho khách xem thử hay test webhook.</p>
+<p>Wagon R hỏi trước <i>Make this site public?</i>. Khi đã chia sẻ, URL công khai hiện ngay dưới tên miền của site.</p>
 {{img:sites-share-tunnel.png|Site được chia sẻ qua Cloudflare quick tunnel}}
 <h2>Tên miền riêng</h2>
 <p>Trong <b>Settings → Cloudflare Tunnel</b>, nhập tunnel token, API token và tên miền. Site chia sẻ sẽ có địa chỉ <code>site.tenmien</code>.</p>

@@ -24,7 +24,7 @@
   </div>
 </div></header>
 <div class="wrap-d docs">
-  <aside id="side" class="side" aria-label="Documentation"><div class="side-g"><p class="side-h"><span class="lang-en">Getting started</span><span class="lang-vi">Bắt đầu</span></p><a href="/docs"><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a href="/docs/install"><span class="lang-en">Installation</span><span class="lang-vi">Cài đặt</span></a><a href="/docs/quick-start"><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a><a href="/docs/operations"><span class="lang-en">Basic usage</span><span class="lang-vi">Sử dụng cơ bản</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Features</span><span class="lang-vi">Tính năng</span></p><a href="/docs/pretty-urls"><span class="lang-en">Pretty URLs (.test)</span><span class="lang-vi">URL đẹp (.test)</span></a><a href="/docs/https"><span class="lang-en">Auto SSL (HTTPS)</span><span class="lang-vi">SSL tự động (HTTPS)</span></a><a href="/docs/php"><span class="lang-en">PHP versions</span><span class="lang-vi">Phiên bản PHP</span></a><a href="/docs/database" aria-current="page"><span class="lang-en">Databases</span><span class="lang-vi">Cơ sở dữ liệu</span></a><a href="/docs/mail"><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a href="/docs/ports-logs"><span class="lang-en">Ports & logs</span><span class="lang-vi">Cổng & log</span></a><a href="/docs/share"><span class="lang-en">Share a site</span><span class="lang-vi">Chia sẻ site</span></a><a href="/docs/portable"><span class="lang-en">Portable</span><span class="lang-vi">Di động</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Help</span><span class="lang-vi">Hỗ trợ</span></p><a href="/docs/faq"><span class="lang-en">FAQ</span><span class="lang-vi">Câu hỏi thường gặp</span></a></div></aside>
+  <aside id="side" class="side" aria-label="Documentation"><div class="side-g"><p class="side-h"><span class="lang-en">Getting started</span><span class="lang-vi">Bắt đầu</span></p><a href="/docs"><span class="lang-en">Introduction</span><span class="lang-vi">Giới thiệu</span></a><a href="/docs/install"><span class="lang-en">Installation</span><span class="lang-vi">Cài đặt</span></a><a href="/docs/quick-start"><span class="lang-en">Your first project</span><span class="lang-vi">Dự án đầu tiên</span></a><a href="/docs/operations"><span class="lang-en">Basic usage</span><span class="lang-vi">Sử dụng cơ bản</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Features</span><span class="lang-vi">Tính năng</span></p><a href="/docs/pretty-urls"><span class="lang-en">Pretty URLs (.wgt)</span><span class="lang-vi">URL đẹp (.wgt)</span></a><a href="/docs/https"><span class="lang-en">Auto SSL (HTTPS)</span><span class="lang-vi">SSL tự động (HTTPS)</span></a><a href="/docs/php"><span class="lang-en">PHP versions</span><span class="lang-vi">Phiên bản PHP</span></a><a href="/docs/database" aria-current="page"><span class="lang-en">Databases</span><span class="lang-vi">Cơ sở dữ liệu</span></a><a href="/docs/mail"><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a><a href="/docs/ports-logs"><span class="lang-en">Ports & logs</span><span class="lang-vi">Cổng & log</span></a><a href="/docs/share"><span class="lang-en">Share a site</span><span class="lang-vi">Chia sẻ site</span></a><a href="/docs/portable"><span class="lang-en">Portable</span><span class="lang-vi">Di động</span></a></div><div class="side-g"><p class="side-h"><span class="lang-en">Help</span><span class="lang-vi">Hỗ trợ</span></p><a href="/docs/faq"><span class="lang-en">FAQ</span><span class="lang-vi">Câu hỏi thường gặp</span></a></div></aside>
   <main id="doc" class="doc">
     <article class="lang-en">
 <h1>Databases</h1>
@@ -35,7 +35,13 @@
 <h2>Import from another stack</h2>
 <p>Wagon R can import MySQL data from another local stack. The data is <b>copied</b>; the original stays untouched.</p>
 <h2>Redis</h2>
-<p>Redis is available as a service you start and stop like the others.</p></article>
+<p>Redis is available as a service you start and stop like the others.</p>
+<h2>Import from Laragon or another MySQL</h2>
+<p>Open <b>Tools → Import databases from Laragon / another MySQL</b>. Two ways:</p>
+<ul>
+<li><b>Live dump</b> — Laragon is detected automatically. Enter host, port, user and password, click <b>Load databases</b>, tick the ones you want and <b>Import</b>. Databases that already exist are skipped unless you tick <b>Replace</b> (it asks you to confirm). The source is only read: Wagon R never starts or stops it.</li>
+<li><b>Copy the data folder</b> — Wagon R finds Laragon's MySQL data folder. Stop Laragon's MySQL first.</li>
+</ul></article>
     <article class="lang-vi">
 <h1>Cơ sở dữ liệu</h1>
 <p>MySQL 8.0 hoặc 8.4 chạy cùng các site. Trình tạo site mới có thể tạo sẵn database cho dự án.</p>
@@ -45,7 +51,13 @@
 <h2>Nhập từ stack khác</h2>
 <p>Wagon R nhập được dữ liệu MySQL từ stack local khác. Dữ liệu được <b>sao chép</b>; bản gốc giữ nguyên.</p>
 <h2>Redis</h2>
-<p>Redis là một dịch vụ, bật tắt như các dịch vụ khác.</p></article>
+<p>Redis là một dịch vụ, bật tắt như các dịch vụ khác.</p>
+<h2>Nhập từ Laragon hoặc MySQL khác</h2>
+<p>Mở <b>Tools → Import databases from Laragon / another MySQL</b>. Có hai cách:</p>
+<ul>
+<li><b>Dump trực tiếp</b> — Laragon được tự nhận ra. Nhập host, port, user, mật khẩu, bấm <b>Load databases</b>, tick các database cần lấy rồi <b>Import</b>. Database đã có sẽ được bỏ qua, trừ khi tick <b>Replace</b> (có hỏi xác nhận). Nguồn chỉ được đọc: Wagon R không bao giờ bật hay tắt nó.</li>
+<li><b>Sao chép thư mục dữ liệu</b> — Wagon R tìm thư mục dữ liệu MySQL của Laragon. Cần tắt MySQL của Laragon trước.</li>
+</ul></article>
     <nav class="pager" aria-label="Pages"><a class="pn prev" href="/docs/php"><small><span class="lang-en">← Previous</span><span class="lang-vi">← Trước</span></small><span class="lang-en">PHP versions</span><span class="lang-vi">Phiên bản PHP</span></a><a class="pn next" href="/docs/mail"><small><span class="lang-en">Next →</span><span class="lang-vi">Tiếp →</span></small><span class="lang-en">Mailpit</span><span class="lang-vi">Mailpit</span></a></nav>
     <p class="edit"><a href="https://github.com/leotrinh/wagon-r/issues/new" rel="noopener"><span class="lang-en">Something wrong or missing? Open an issue</span><span class="lang-vi">Thiếu hoặc sai? Mở issue</span></a></p>
   </main>

@@ -8,7 +8,7 @@
     "f.title": "Đủ mọi thứ một dự án PHP cần. Không thừa gì.",
     "f1.t": "Cài đặt một cú nhấp", "f1.d": "Tải bản chính thức của Apache, PHP 7.4 / 8.2 / 8.3, MySQL 8.0 / 8.4, Nginx, Redis và Mailpit.",
     "f2.t": "Start All ở bất cứ đâu", "f2.d": "Bật, tắt, khởi động lại từng dịch vụ — hoặc tất cả — từ cửa sổ hay khay hệ thống. Tự khởi động tuỳ chọn.",
-    "f3.t": "Tên miền .test tự động", "f3.d": "Mỗi thư mục thành <code>thư-mục.test</code>, vhost và file hosts luôn được đồng bộ.",
+    "f3.t": "Tên miền .wgt tự động", "f3.d": "Mỗi thư mục thành <code>thư-mục.wgt</code>, vhost và file hosts luôn được đồng bộ.",
     "f4.t": "HTTPS một cú nhấp", "f4.d": "Chứng chỉ local tin cậy qua mkcert. Không còn cảnh báo trình duyệt.",
     "f5.t": "Xung đột cổng, rõ ràng", "f5.d": "Thấy ngay tiến trình và PID đang chiếm cổng. Có trình xem log trực tiếp.",
     "f6.t": "Trình tạo site mới", "f6.d": "PHP, HTML, WordPress hoặc Laravel — kèm tạo database nếu cần.",
