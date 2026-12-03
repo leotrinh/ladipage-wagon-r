@@ -43,6 +43,7 @@ h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.02em;line-height:1.15;margi
 .card h3{font-size:16px;margin:0 0 8px}.card p{margin:0;color:var(--mu);font-size:15px}
 .soon{display:flex;gap:14px;align-items:flex-start;margin-top:24px;padding:18px 20px;border:1px dashed var(--bd);border-radius:12px;color:var(--mu)}.soon p{margin:0}
 .tag{flex:none;font-size:12px;font-weight:600;color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 40%,transparent);border-radius:99px;padding:2px 10px}
+.tag.new{color:var(--ac);border-color:color-mix(in srgb,var(--ac) 40%,transparent)}.soon:has(.new){border-style:solid}
 .priv h2{margin-bottom:24px}.checks{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:12px}
 .checks li{border:1px solid var(--bd);border-radius:99px;padding:8px 16px;font-size:15px}.checks li::before{content:"✓ ";color:var(--ac);font-weight:700}
 .contact{display:grid;grid-template-columns:1fr 1.4fr;gap:56px}.muted{color:var(--mu)}

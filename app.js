@@ -15,7 +15,7 @@
     "f7.t": "Mail và database có sẵn", "f7.d": "PHP mail() được Mailpit bắt lại. Mở database của từng site bằng Adminer tích hợp.",
     "f8.t": "Di động từ thiết kế", "f8.d": "Mọi dữ liệu nằm trong thư mục bạn cài. Nhập dữ liệu MySQL từ stack khác — chỉ sao chép, không di chuyển.",
     "f9.t": "Sáng, tối, EN, VI", "f9.d": "Đổi giao diện một cú nhấp. Tiếng Anh và tiếng Việt.",
-    "soon.tag": "Đang phát triển", "soon.d": "Chỉnh sửa đầy đủ php.ini / my.ini / httpd / nginx và trình quản lý extension PHP — ionCube, Xdebug, MongoDB, Redis… tự tìm và cài.",
+    "soon.tag": "Mới ở 0.2", "soon.d": "Đổi phiên bản PHP, chỉnh cấu hình riêng php.ini / my.ini / httpd / nginx, cài extension PHP (ionCube, Xdebug, MongoDB, Redis, APCu…) bằng một cú nhấp, và chia sẻ site qua Cloudflare Tunnel.",
     "p.title": "Máy của bạn, việc của bạn.", p1: "Không telemetry", p2: "Không cần tài khoản", p3: "Không quảng cáo", p4: "Chỉ lên mạng để tải bản server",
     "c.title": "Liên hệ", "c.lead": "Câu hỏi, báo lỗi hay ý tưởng — gửi một lời nhắn.", "c.support": "Thích Wagon R? Ủng hộ tác giả:",
     "c.name": "Họ tên", "c.email": "Email", "c.phone": "Số điện thoại (không bắt buộc)", "c.product": "Sản phẩm", "c.message": "Nội dung", "c.send": "Gửi tin nhắn",

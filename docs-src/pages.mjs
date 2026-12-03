@@ -42,11 +42,18 @@ export const pages = [
     en: { title: "Installation", desc: "Install Wagon R on Windows.", body: `
 <h1>Installation</h1>
 <ol class="steps">
-<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.1.0_x64-setup.exe</code>, about 2.8 MB).</li>
-<li><b>Run it</b> and choose an install folder, for example <code>D:\\WagonR</code>. All data — server builds, sites, databases, logs — lives in this folder, so pick a drive with space. If you keep the per-user default, Wagon R uses <code>%USERPROFILE%\\WagonR</code>.</li>
+<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.2.0_x64-setup.exe</code>).</li>
+<li><b>Run it</b> and choose an install folder you own, for example <code>D:\\WagonR</code>.</li>
 <li><b>Open Wagon R</b> and click <b>Install stack</b>, or pick versions yourself in the <b>Downloads</b> tab. Wagon R downloads the official builds.</li>
 </ol>
-<p>The folder holds <code>bin</code>, <code>data</code>, <code>etc</code>, <code>logs</code> and <code>www</code>. Your projects go in <code>www</code>.</p>
+<h2>Your Home folder</h2>
+<p>Wagon R keeps everything in one <b>Home</b> folder: <code>bin</code>, <code>www</code>, <code>data</code>, <code>etc</code>, <code>logs</code> and <code>wagon-r.json</code>. Your projects go in <code>www</code>. Its path is saved once in <code>%APPDATA%\\dev.leotrinh.wagonr\\home.json</code>, and every way of running Wagon R — the installed app, a bare <code>wagon-r.exe</code> or a future Microsoft Store build — reads that same file.</p>
+<ul>
+<li><b>First start:</b> if the folder you chose in the installer already holds Wagon R data, it becomes Home automatically (so does an old <code>%USERPROFILE%\\WagonR</code> from v0.1.0). Otherwise Wagon R asks once: <i>Where should Wagon R live?</i> It suggests the install folder when it is your own folder, else <code>%USERPROFILE%\\WagonR</code>.</li>
+<li><b>Change later:</b> <b>Settings → General → Home folder</b>. <b>Move data here</b> copies everything and keeps the old folder; <b>Switch to this folder</b> uses the folder as it is. Both stop services first. Program Files, AppData and Windows folders are refused.</li>
+<li><b>Portable mode:</b> put an empty <code>portable.flag</code> next to <code>wagon-r.exe</code> and Home is that folder.</li>
+<li><b>Upgrades</b> keep the saved Home; <b>uninstall</b> keeps the Home folder.</li>
+</ul>
 {{img:install-stack.png|Install stack with version choices}}
 <h2>What can be installed</h2>
 <table><thead><tr><th>Service</th><th>Versions</th></tr></thead><tbody>
@@ -69,15 +76,22 @@ export const pages = [
 </tbody></table>
 <p>Change them in <b>Settings → Ports</b>.</p>
 <h2>Moving or uninstalling</h2>
-<p>Because everything is in the install folder, the setup is portable. Uninstalling Wagon R keeps your data folder, so your sites and databases stay where they are.</p>` },
+<p>Because everything is in the install folder, the setup is portable. Uninstalling Wagon R keeps your Home folder, so your sites and databases stay where they are.</p>` },
     vi: { title: "Cài đặt", body: `
 <h1>Cài đặt</h1>
 <ol class="steps">
-<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.1.0_x64-setup.exe</code>, khoảng 2.8 MB).</li>
-<li><b>Chạy</b> và chọn thư mục cài, ví dụ <code>D:\\WagonR</code>. Mọi dữ liệu — bản server, site, database, log — nằm trong thư mục này, nên chọn ổ còn nhiều chỗ. Nếu giữ mặc định cài theo người dùng, Wagon R dùng <code>%USERPROFILE%\\WagonR</code>.</li>
+<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.2.0_x64-setup.exe</code>).</li>
+<li><b>Chạy</b> và chọn thư mục cài của bạn, ví dụ <code>D:\\WagonR</code>.</li>
 <li><b>Mở Wagon R</b> và bấm <b>Install stack</b>, hoặc tự chọn phiên bản trong tab <b>Downloads</b>. Wagon R tải bản chính thức về.</li>
 </ol>
-<p>Thư mục gồm <code>bin</code>, <code>data</code>, <code>etc</code>, <code>logs</code> và <code>www</code>. Dự án của bạn đặt trong <code>www</code>.</p>
+<h2>Thư mục Home</h2>
+<p>Wagon R giữ mọi thứ trong một thư mục <b>Home</b>: <code>bin</code>, <code>www</code>, <code>data</code>, <code>etc</code>, <code>logs</code> và <code>wagon-r.json</code>. Dự án đặt trong <code>www</code>. Đường dẫn được lưu một lần trong <code>%APPDATA%\\dev.leotrinh.wagonr\\home.json</code>; mọi cách chạy Wagon R — app đã cài, chạy thẳng <code>wagon-r.exe</code> hay bản Microsoft Store sau này — đều đọc cùng file đó.</p>
+<ul>
+<li><b>Lần đầu mở:</b> nếu thư mục chọn trong bộ cài đã có dữ liệu Wagon R, nó tự thành Home (thư mục <code>%USERPROFILE%\\WagonR</code> cũ từ v0.1.0 cũng vậy). Nếu không, Wagon R hỏi một lần: <i>Where should Wagon R live?</i> Gợi ý là thư mục cài nếu đó là thư mục của bạn, nếu không thì <code>%USERPROFILE%\\WagonR</code>.</li>
+<li><b>Đổi sau:</b> <b>Settings → General → Home folder</b>. <b>Move data here</b> sao chép toàn bộ và giữ thư mục cũ; <b>Switch to this folder</b> dùng thư mục như hiện có. Cả hai đều dừng dịch vụ trước. Không cho chọn Program Files, AppData hay thư mục Windows.</li>
+<li><b>Chế độ portable:</b> đặt một file rỗng <code>portable.flag</code> cạnh <code>wagon-r.exe</code> thì Home là thư mục đó.</li>
+<li><b>Nâng cấp</b> giữ nguyên Home đã lưu; <b>gỡ cài đặt</b> giữ lại thư mục Home.</li>
+</ul>
 {{img:install-stack.png|Install stack với các lựa chọn phiên bản}}
 <h2>Có thể cài những gì</h2>
 <table><thead><tr><th>Dịch vụ</th><th>Phiên bản</th></tr></thead><tbody>
@@ -100,7 +114,7 @@ export const pages = [
 </tbody></table>
 <p>Đổi trong <b>Settings → Ports</b>.</p>
 <h2>Di chuyển hoặc gỡ cài đặt</h2>
-<p>Vì mọi thứ nằm trong thư mục cài nên bộ cài di động được. Gỡ Wagon R vẫn giữ lại thư mục dữ liệu, nên site và database còn nguyên.</p>` } },
+<p>Vì mọi thứ nằm trong thư mục cài nên bộ cài di động được. Gỡ Wagon R vẫn giữ lại thư mục Home, nên site và database còn nguyên.</p>` } },
 
   { slug: "quick-start", group: "start",
     en: { title: "Your first project", desc: "Create a PHP, WordPress or Laravel site in Wagon R.", body: `
