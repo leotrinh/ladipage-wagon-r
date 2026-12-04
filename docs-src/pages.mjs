@@ -42,7 +42,7 @@ export const pages = [
     en: { title: "Installation", desc: "Install Wagon R on Windows.", body: `
 <h1>Installation</h1>
 <ol class="steps">
-<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.3.0_x64-setup.exe</code>).</li>
+<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.3.1_x64-setup.exe</code>).</li>
 <li><b>Run it</b> and choose an install folder you own, for example <code>D:\\WagonR</code>.</li>
 <li><b>Open Wagon R</b> and click <b>Install stack</b>, or pick versions yourself in the <b>Downloads</b> tab. Wagon R downloads the official builds.</li>
 </ol>
@@ -80,7 +80,7 @@ export const pages = [
     vi: { title: "Cài đặt", body: `
 <h1>Cài đặt</h1>
 <ol class="steps">
-<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.3.0_x64-setup.exe</code>).</li>
+<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.3.1_x64-setup.exe</code>).</li>
 <li><b>Chạy</b> và chọn thư mục cài của bạn, ví dụ <code>D:\\WagonR</code>.</li>
 <li><b>Mở Wagon R</b> và bấm <b>Install stack</b>, hoặc tự chọn phiên bản trong tab <b>Downloads</b>. Wagon R tải bản chính thức về.</li>
 </ol>
@@ -144,9 +144,12 @@ export const pages = [
     en: { title: "Basic usage", desc: "Start, stop, tray menu and everyday tips.", body: `
 <h1>Basic usage</h1>
 <h2>The window</h2>
-<p>The sidebar has six tabs: <b>Services</b>, <b>Sites</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> and <b>Downloads</b>. At the bottom are the theme toggle, the EN/VI switch, <b>Settings</b> and <b>About</b>.</p>
+<p>The sidebar has seven tabs: <b>Dashboard</b>, <b>Services</b>, <b>Sites</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> and <b>Downloads</b>. At the bottom are the theme toggle, the EN/VI switch, <b>Settings</b> and <b>About</b>.</p>
+<h2>Dashboard</h2>
+<p><b>Dashboard</b> is the first page that opens. Four tiles show <b>Services running</b> (with a coloured pip per service), <b>Stack memory</b> (RAM, CPU and a sparkline), <b>Machine memory</b> and <b>Sites</b> (your <code>*.domain</code>). Below are a <b>Memory by service</b> donut and a <b>Memory over time</b> chart for the last 2 minutes. Click the Services tile or <b>Manage services →</b> to open Services; the Sites tile opens Sites.</p>
+{{img:dashboard.png|Wagon R Dashboard}}
 <h2>Start and stop</h2>
-<p>On <b>Services</b>, each row has a version dropdown and <b>Start</b> / <b>Stop</b> / <b>Restart</b>. <b>Start All</b> starts Apache, PHP and MySQL by default; once they all run it is replaced by the red <b>Stop All</b>.</p>
+<p>On <b>Services</b>, each service is a card with live RAM and CPU (summed over its whole process tree), a sparkline, a version picker and <b>Start</b> / <b>Restart</b> / <b>Stop</b>. If a service is stopped from outside Wagon R — another stack's "stop all", Task Manager, a shutdown — its card says so and offers <b>Restart</b> and <b>Logs</b>. <b>Start All</b> starts Apache, PHP and MySQL by default; once they all run it is replaced by the red <b>Stop All</b>.</p>
 {{img:main-window.png|Services tab with Stop All}}
 <h2>Tray menu</h2>
 <p>Close the window and Wagon R keeps running in the tray. The tray menu opens the window, controls the services and has <b>About Wagon R</b> and <b>Quit</b>. Only one Wagon R runs at a time: launching it again brings the open window to the front.</p>
@@ -163,9 +166,12 @@ export const pages = [
     vi: { title: "Sử dụng cơ bản", body: `
 <h1>Sử dụng cơ bản</h1>
 <h2>Cửa sổ</h2>
-<p>Thanh bên có sáu tab: <b>Services</b>, <b>Sites</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> và <b>Downloads</b>. Phía dưới là nút đổi giao diện, nút EN/VI, <b>Settings</b> và <b>About</b>.</p>
+<p>Thanh bên có bảy tab: <b>Dashboard</b>, <b>Services</b>, <b>Sites</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> và <b>Downloads</b>. Phía dưới là nút đổi giao diện, nút EN/VI, <b>Settings</b> và <b>About</b>.</p>
+<h2>Dashboard</h2>
+<p><b>Dashboard</b> là trang mở đầu tiên. Bốn ô hiện <b>Services running</b> (mỗi dịch vụ một chấm màu), <b>Stack memory</b> (RAM, CPU và biểu đồ nhỏ), <b>Machine memory</b> và <b>Sites</b> (<code>*.tenmien</code> của bạn). Bên dưới là biểu đồ tròn <b>Memory by service</b> và biểu đồ <b>Memory over time</b> trong 2 phút gần nhất. Bấm ô Services hoặc <b>Manage services →</b> để mở Services; ô Sites mở Sites.</p>
+{{img:dashboard.png|Dashboard của Wagon R}}
 <h2>Bật và tắt</h2>
-<p>Ở <b>Services</b>, mỗi dòng có ô chọn phiên bản và nút <b>Start</b> / <b>Stop</b> / <b>Restart</b>. <b>Start All</b> mặc định bật Apache, PHP và MySQL; khi tất cả đã chạy, nút đổi thành <b>Stop All</b> màu đỏ.</p>
+<p>Ở <b>Services</b>, mỗi dịch vụ là một thẻ có RAM và CPU trực tiếp (cộng cả cây tiến trình), biểu đồ nhỏ, ô chọn phiên bản và nút <b>Start</b> / <b>Restart</b> / <b>Stop</b>. Nếu dịch vụ bị tắt từ bên ngoài Wagon R — "stop all" của stack khác, Task Manager, tắt máy — thẻ sẽ báo và có nút <b>Restart</b>, <b>Logs</b>. <b>Start All</b> mặc định bật Apache, PHP và MySQL; khi tất cả đã chạy, nút đổi thành <b>Stop All</b> màu đỏ.</p>
 {{img:main-window.png|Tab Services với nút Stop All}}
 <h2>Menu khay</h2>
 <p>Đóng cửa sổ thì Wagon R vẫn chạy dưới khay. Menu khay mở lại cửa sổ, điều khiển dịch vụ, có <b>About Wagon R</b> và <b>Quit</b>. Mỗi lúc chỉ chạy một Wagon R: mở lần nữa sẽ đưa cửa sổ đang mở lên trước.</p>
@@ -188,7 +194,7 @@ export const pages = [
 <h2>Search</h2>
 <p>The search box in <b>Sites</b> finds a site by name, domain, folder or public URL.</p>
 <h2>Change the domain</h2>
-<p>New installs use <code>.wgt</code>. Change it in <b>Settings → General → Local development domain</b>: pick <code>.wgt</code>, <code>.test</code>, <code>.localhost</code> or type your own. <b>Apply to all sites</b> moves every site at once: it rewrites the vhosts, restarts Apache/Nginx, renews the HTTPS certificate, updates the hosts file (Windows asks for admin) and stops public shares. Installs from before v0.3.0 keep their current domain until you change it.</p>
+<p>New installs use <code>.wgt</code>. Change it in <b>Settings → General → Local development domain</b>: pick <code>.wgt</code> (default), <code>.test</code>, <code>.local</code>, <code>.localhost</code> or type your own. <code>.dev</code> and <code>.app</code> are blocked because browsers force HTTPS on them. <b>Apply to all sites</b> moves every site at once: it rewrites the vhosts, restarts Apache/Nginx, renews the HTTPS certificate, updates the hosts file (Windows asks for admin) and stops public shares. Installs from before v0.3.1 keep their current domain until you change it.</p>
 <p>Works with both Apache and Nginx; PHP runs through FastCGI shared by both.</p>` },
     vi: { title: "URL đẹp (.wgt)", body: `
 <h1>URL đẹp</h1>
@@ -197,7 +203,7 @@ export const pages = [
 <h2>Tìm kiếm</h2>
 <p>Ô tìm kiếm trong <b>Sites</b> tìm site theo tên, tên miền, thư mục hoặc URL công khai.</p>
 <h2>Đổi tên miền</h2>
-<p>Bản cài mới dùng <code>.wgt</code>. Đổi trong <b>Settings → General → Local development domain</b>: chọn <code>.wgt</code>, <code>.test</code>, <code>.localhost</code> hoặc tự nhập. <b>Apply to all sites</b> chuyển mọi site cùng lúc: ghi lại vhost, khởi động lại Apache/Nginx, cấp lại chứng chỉ HTTPS, cập nhật file hosts (Windows hỏi quyền admin) và dừng các chia sẻ công khai. Bản cài từ trước v0.3.0 giữ tên miền cũ cho tới khi bạn đổi.</p>
+<p>Bản cài mới dùng <code>.wgt</code>. Đổi trong <b>Settings → General → Local development domain</b>: chọn <code>.wgt</code> (mặc định), <code>.test</code>, <code>.local</code>, <code>.localhost</code> hoặc tự nhập. <code>.dev</code> và <code>.app</code> bị chặn vì trình duyệt luôn ép HTTPS với chúng. <b>Apply to all sites</b> chuyển mọi site cùng lúc: ghi lại vhost, khởi động lại Apache/Nginx, cấp lại chứng chỉ HTTPS, cập nhật file hosts (Windows hỏi quyền admin) và dừng các chia sẻ công khai. Bản cài từ trước v0.3.1 giữ tên miền cũ cho tới khi bạn đổi.</p>
 <p>Chạy được với cả Apache và Nginx; PHP chạy qua FastCGI dùng chung.</p>` } },
 
   { slug: "https", group: "features",
