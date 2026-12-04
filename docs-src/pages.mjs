@@ -42,7 +42,7 @@ export const pages = [
     en: { title: "Installation", desc: "Install Wagon R on Windows.", body: `
 <h1>Installation</h1>
 <ol class="steps">
-<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.4.0_x64-setup.exe</code>).</li>
+<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_x64-setup.exe</code>).</li>
 <li><b>Run it</b> and choose an install folder you own, for example <code>D:\\WagonR</code>.</li>
 <li><b>Open Wagon R</b> and click <b>Install stack</b>, or pick versions yourself in <b>Packages</b> (click <b>Install</b> next to a version). Wagon R downloads the official builds.</li>
 </ol>
@@ -82,7 +82,7 @@ export const pages = [
     vi: { title: "Cài đặt", body: `
 <h1>Cài đặt</h1>
 <ol class="steps">
-<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.4.0_x64-setup.exe</code>).</li>
+<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_x64-setup.exe</code>).</li>
 <li><b>Chạy</b> và chọn thư mục cài của bạn, ví dụ <code>D:\\WagonR</code>.</li>
 <li><b>Mở Wagon R</b> và bấm <b>Install stack</b>, hoặc tự chọn phiên bản trong <b>Packages</b> (bấm <b>Install</b> cạnh phiên bản). Wagon R tải bản chính thức về.</li>
 </ol>
