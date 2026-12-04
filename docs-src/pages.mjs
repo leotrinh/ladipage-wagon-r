@@ -42,9 +42,9 @@ export const pages = [
     en: { title: "Installation", desc: "Install Wagon R on Windows.", body: `
 <h1>Installation</h1>
 <ol class="steps">
-<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.3.1_x64-setup.exe</code>).</li>
+<li><b>Download</b> the installer from <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.4.0_x64-setup.exe</code>).</li>
 <li><b>Run it</b> and choose an install folder you own, for example <code>D:\\WagonR</code>.</li>
-<li><b>Open Wagon R</b> and click <b>Install stack</b>, or pick versions yourself in the <b>Downloads</b> tab. Wagon R downloads the official builds.</li>
+<li><b>Open Wagon R</b> and click <b>Install stack</b>, or pick versions yourself in <b>Packages</b> (click <b>Install</b> next to a version). Wagon R downloads the official builds.</li>
 </ol>
 <h2>Your Home folder</h2>
 <p>Wagon R keeps everything in one <b>Home</b> folder: <code>bin</code>, <code>www</code>, <code>data</code>, <code>etc</code>, <code>logs</code> and <code>wagon-r.json</code>. Your projects go in <code>www</code>. Its path is saved once in <code>%APPDATA%\\dev.leotrinh.wagonr\\home.json</code>, and every way of running Wagon R — the installed app, a bare <code>wagon-r.exe</code> or a future Microsoft Store build — reads that same file.</p>
@@ -72,6 +72,8 @@ export const pages = [
 <tr><td>MySQL</td><td><code>3306</code></td></tr>
 <tr><td>PHP FastCGI</td><td><code>9071</code></td></tr>
 <tr><td>Redis</td><td><code>6379</code></td></tr>
+<tr><td>PostgreSQL</td><td><code>5432</code></td></tr>
+<tr><td>MongoDB</td><td><code>27017</code></td></tr>
 <tr><td>Mailpit</td><td>SMTP <code>1025</code>, web UI <code>8025</code></td></tr>
 </tbody></table>
 <p>Change them in <b>Settings → Ports</b>.</p>
@@ -80,9 +82,9 @@ export const pages = [
     vi: { title: "Cài đặt", body: `
 <h1>Cài đặt</h1>
 <ol class="steps">
-<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.3.1_x64-setup.exe</code>).</li>
+<li><b>Tải</b> bộ cài từ <a href="https://github.com/leotrinh/wagon-r/releases/latest">GitHub releases</a> (<code>Wagon_R_0.4.0_x64-setup.exe</code>).</li>
 <li><b>Chạy</b> và chọn thư mục cài của bạn, ví dụ <code>D:\\WagonR</code>.</li>
-<li><b>Mở Wagon R</b> và bấm <b>Install stack</b>, hoặc tự chọn phiên bản trong tab <b>Downloads</b>. Wagon R tải bản chính thức về.</li>
+<li><b>Mở Wagon R</b> và bấm <b>Install stack</b>, hoặc tự chọn phiên bản trong <b>Packages</b> (bấm <b>Install</b> cạnh phiên bản). Wagon R tải bản chính thức về.</li>
 </ol>
 <h2>Thư mục Home</h2>
 <p>Wagon R giữ mọi thứ trong một thư mục <b>Home</b>: <code>bin</code>, <code>www</code>, <code>data</code>, <code>etc</code>, <code>logs</code> và <code>wagon-r.json</code>. Dự án đặt trong <code>www</code>. Đường dẫn được lưu một lần trong <code>%APPDATA%\\dev.leotrinh.wagonr\\home.json</code>; mọi cách chạy Wagon R — app đã cài, chạy thẳng <code>wagon-r.exe</code> hay bản Microsoft Store sau này — đều đọc cùng file đó.</p>
@@ -110,6 +112,8 @@ export const pages = [
 <tr><td>MySQL</td><td><code>3306</code></td></tr>
 <tr><td>PHP FastCGI</td><td><code>9071</code></td></tr>
 <tr><td>Redis</td><td><code>6379</code></td></tr>
+<tr><td>PostgreSQL</td><td><code>5432</code></td></tr>
+<tr><td>MongoDB</td><td><code>27017</code></td></tr>
 <tr><td>Mailpit</td><td>SMTP <code>1025</code>, giao diện web <code>8025</code></td></tr>
 </tbody></table>
 <p>Đổi trong <b>Settings → Ports</b>.</p>
@@ -144,7 +148,7 @@ export const pages = [
     en: { title: "Basic usage", desc: "Start, stop, tray menu and everyday tips.", body: `
 <h1>Basic usage</h1>
 <h2>The window</h2>
-<p>The sidebar has seven tabs: <b>Dashboard</b>, <b>Services</b>, <b>Sites</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> and <b>Downloads</b>. At the bottom are the theme toggle, the EN/VI switch, <b>Settings</b> and <b>About</b>.</p>
+<p>The sidebar has eight tabs: <b>Dashboard</b>, <b>Services</b>, <b>Sites</b>, <b>Runtimes</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> and <b>Packages</b>. At the bottom are the theme toggle, the EN/VI switch, <b>Settings</b> and <b>About</b>.</p>
 <h2>Dashboard</h2>
 <p><b>Dashboard</b> is the first page that opens. Four tiles show <b>Services running</b> (with a coloured pip per service), <b>Stack memory</b> (RAM, CPU and a sparkline), <b>Machine memory</b> and <b>Sites</b> (your <code>*.domain</code>). Below are a <b>Memory by service</b> donut and a <b>Memory over time</b> chart for the last 2 minutes. Click the Services tile or <b>Manage services →</b> to open Services; the Sites tile opens Sites.</p>
 {{img:dashboard.png|Wagon R Dashboard}}
@@ -166,7 +170,7 @@ export const pages = [
     vi: { title: "Sử dụng cơ bản", body: `
 <h1>Sử dụng cơ bản</h1>
 <h2>Cửa sổ</h2>
-<p>Thanh bên có bảy tab: <b>Dashboard</b>, <b>Services</b>, <b>Sites</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> và <b>Downloads</b>. Phía dưới là nút đổi giao diện, nút EN/VI, <b>Settings</b> và <b>About</b>.</p>
+<p>Thanh bên có tám tab: <b>Dashboard</b>, <b>Services</b>, <b>Sites</b>, <b>Runtimes</b>, <b>Logs</b>, <b>Config</b>, <b>Tools</b> và <b>Packages</b>. Phía dưới là nút đổi giao diện, nút EN/VI, <b>Settings</b> và <b>About</b>.</p>
 <h2>Dashboard</h2>
 <p><b>Dashboard</b> là trang mở đầu tiên. Bốn ô hiện <b>Services running</b> (mỗi dịch vụ một chấm màu), <b>Stack memory</b> (RAM, CPU và biểu đồ nhỏ), <b>Machine memory</b> và <b>Sites</b> (<code>*.tenmien</code> của bạn). Bên dưới là biểu đồ tròn <b>Memory by service</b> và biểu đồ <b>Memory over time</b> trong 2 phút gần nhất. Bấm ô Services hoặc <b>Manage services →</b> để mở Services; ô Sites mở Sites.</p>
 {{img:dashboard.png|Dashboard của Wagon R}}
@@ -194,7 +198,7 @@ export const pages = [
 <h2>Search</h2>
 <p>The search box in <b>Sites</b> finds a site by name, domain, folder or public URL.</p>
 <h2>Change the domain</h2>
-<p>New installs use <code>.wgt</code>. Change it in <b>Settings → General → Local development domain</b>: pick <code>.wgt</code> (default), <code>.test</code>, <code>.local</code>, <code>.localhost</code> or type your own. <code>.dev</code> and <code>.app</code> are blocked because browsers force HTTPS on them. <b>Apply to all sites</b> moves every site at once: it rewrites the vhosts, restarts Apache/Nginx, renews the HTTPS certificate, updates the hosts file (Windows asks for admin) and stops public shares. Installs from before v0.3.1 keep their current domain until you change it.</p>
+<p>New installs use <code>.wgt</code>. Change it in <b>Settings → General → Local development domain</b>: pick <code>.wgt</code> (default), <code>.test</code>, <code>.local</code>, <code>.localhost</code> or type your own. <code>.dev</code> and <code>.app</code> are blocked because browsers force HTTPS on them. <b>Apply to all sites</b> moves every site at once: it rewrites the vhosts, restarts Apache/Nginx, renews the HTTPS certificate, updates the hosts file (Windows asks for admin) and stops public shares. Installs from before v0.4.0 keep their current domain until you change it.</p>
 <p>Works with both Apache and Nginx; PHP runs through FastCGI shared by both.</p>` },
     vi: { title: "URL đẹp (.wgt)", body: `
 <h1>URL đẹp</h1>
@@ -203,7 +207,7 @@ export const pages = [
 <h2>Tìm kiếm</h2>
 <p>Ô tìm kiếm trong <b>Sites</b> tìm site theo tên, tên miền, thư mục hoặc URL công khai.</p>
 <h2>Đổi tên miền</h2>
-<p>Bản cài mới dùng <code>.wgt</code>. Đổi trong <b>Settings → General → Local development domain</b>: chọn <code>.wgt</code> (mặc định), <code>.test</code>, <code>.local</code>, <code>.localhost</code> hoặc tự nhập. <code>.dev</code> và <code>.app</code> bị chặn vì trình duyệt luôn ép HTTPS với chúng. <b>Apply to all sites</b> chuyển mọi site cùng lúc: ghi lại vhost, khởi động lại Apache/Nginx, cấp lại chứng chỉ HTTPS, cập nhật file hosts (Windows hỏi quyền admin) và dừng các chia sẻ công khai. Bản cài từ trước v0.3.1 giữ tên miền cũ cho tới khi bạn đổi.</p>
+<p>Bản cài mới dùng <code>.wgt</code>. Đổi trong <b>Settings → General → Local development domain</b>: chọn <code>.wgt</code> (mặc định), <code>.test</code>, <code>.local</code>, <code>.localhost</code> hoặc tự nhập. <code>.dev</code> và <code>.app</code> bị chặn vì trình duyệt luôn ép HTTPS với chúng. <b>Apply to all sites</b> chuyển mọi site cùng lúc: ghi lại vhost, khởi động lại Apache/Nginx, cấp lại chứng chỉ HTTPS, cập nhật file hosts (Windows hỏi quyền admin) và dừng các chia sẻ công khai. Bản cài từ trước v0.4.0 giữ tên miền cũ cho tới khi bạn đổi.</p>
 <p>Chạy được với cả Apache và Nginx; PHP chạy qua FastCGI dùng chung.</p>` } },
 
   { slug: "https", group: "features",
@@ -226,7 +230,9 @@ export const pages = [
 <h2>Extensions</h2>
 <p>Each PHP version has its own extensions. <b>Find &amp; install</b> fetches ionCube, Xdebug, MongoDB, Redis, APCu and others from PECL, xdebug.org and ioncube.com.</p>
 <h2>Your own config</h2>
-<p>The editors in <b>Config</b> write <code>user.ini</code>, <code>user.conf</code> and <code>user.cnf</code>. These override the configs Wagon R generates and are never overwritten, so your changes survive updates and version switches.</p>` },
+<p>The editors in <b>Config</b> write <code>user.ini</code>, <code>user.conf</code> and <code>user.cnf</code>. These override the configs Wagon R generates and are never overwritten, so your changes survive updates and version switches.</p>
+<h2>Performance</h2>
+<p>PHP runs as a pool of 4–8 <code>php-cgi</code> workers (based on your CPU cores) on consecutive ports from <code>9071</code>. Apache sends each request to the least busy worker; Nginx uses an upstream. OPcache is on, and file edits still show immediately.</p>` },
     vi: { title: "Phiên bản PHP", body: `
 <h1>Phiên bản PHP</h1>
 <p>Wagon R cài được PHP 7.4, 8.2 và 8.3. PHP chạy dạng FastCGI, dùng chung cho Apache và Nginx, nên đổi web server không ảnh hưởng thiết lập PHP.</p>
@@ -236,12 +242,21 @@ export const pages = [
 <h2>Extension</h2>
 <p>Mỗi phiên bản PHP có extension riêng. <b>Find &amp; install</b> tải ionCube, Xdebug, MongoDB, Redis, APCu… từ PECL, xdebug.org và ioncube.com.</p>
 <h2>Cấu hình riêng của bạn</h2>
-<p>Các trình sửa trong <b>Config</b> ghi vào <code>user.ini</code>, <code>user.conf</code> và <code>user.cnf</code>. Các file này ghi đè cấu hình Wagon R sinh ra và không bao giờ bị ghi lại, nên thay đổi của bạn còn nguyên khi cập nhật hay đổi phiên bản.</p>` } },
+<p>Các trình sửa trong <b>Config</b> ghi vào <code>user.ini</code>, <code>user.conf</code> và <code>user.cnf</code>. Các file này ghi đè cấu hình Wagon R sinh ra và không bao giờ bị ghi lại, nên thay đổi của bạn còn nguyên khi cập nhật hay đổi phiên bản.</p>
+<h2>Hiệu năng</h2>
+<p>PHP chạy thành nhóm 4–8 worker <code>php-cgi</code> (tuỳ số nhân CPU) trên các cổng liên tiếp từ <code>9071</code>. Apache gửi mỗi request tới worker rảnh nhất; Nginx dùng upstream. OPcache được bật, sửa file vẫn thấy ngay.</p>` } },
 
   { slug: "database", group: "features",
     en: { title: "Databases", desc: "MySQL, Adminer and importing data.", body: `
 <h1>Databases</h1>
-<p>MySQL 8.0 or 8.4 runs alongside your sites. The New site wizard can create a database for a project.</p>
+<p>MySQL 8.0 or 8.4 runs alongside your sites. The New site wizard can create a database for a project. MySQL also listens on <code>::1</code>, so connecting to <code>localhost</code> no longer waits about 2 seconds.</p>
+<h2>PostgreSQL and MongoDB</h2>
+<p>PostgreSQL 18, 17 or 16 and MongoDB 8.2 or 8.0 are optional services: install them from <b>Packages</b> (they are not part of <b>Install stack</b>; pgAdmin, docs and debug symbols are skipped). The first start sets up the data folder:</p>
+<ul>
+<li><b>PostgreSQL</b> — user <code>postgres</code> with no password (trust, local only), port <code>5432</code>.</li>
+<li><b>MongoDB</b> — data in <code>data\\mongodb</code>, port <code>27017</code>.</li>
+</ul>
+<p>Both listen on <code>127.0.0.1</code> and <code>::1</code> only. Change their ports in <b>Settings → Ports</b>.</p>
 <h2>Built-in Adminer</h2>
 <p>Every site has an <b>open DB</b> shortcut that opens its database in the built-in Adminer manager — no separate tool needed.</p>
 {{img:adminer.png|Built-in Adminer database manager}}
@@ -257,7 +272,14 @@ export const pages = [
 </ul>` },
     vi: { title: "Cơ sở dữ liệu", body: `
 <h1>Cơ sở dữ liệu</h1>
-<p>MySQL 8.0 hoặc 8.4 chạy cùng các site. Trình tạo site mới có thể tạo sẵn database cho dự án.</p>
+<p>MySQL 8.0 hoặc 8.4 chạy cùng các site. Trình tạo site mới có thể tạo sẵn database cho dự án. MySQL lắng nghe cả <code>::1</code>, nên kết nối tới <code>localhost</code> không còn chờ khoảng 2 giây.</p>
+<h2>PostgreSQL và MongoDB</h2>
+<p>PostgreSQL 18, 17, 16 và MongoDB 8.2, 8.0 là dịch vụ tuỳ chọn: cài trong <b>Packages</b> (không nằm trong <b>Install stack</b>; bỏ qua pgAdmin, tài liệu và debug symbols). Lần bật đầu tiên sẽ khởi tạo thư mục dữ liệu:</p>
+<ul>
+<li><b>PostgreSQL</b> — user <code>postgres</code> không mật khẩu (trust, chỉ local), cổng <code>5432</code>.</li>
+<li><b>MongoDB</b> — dữ liệu ở <code>data\\mongodb</code>, cổng <code>27017</code>.</li>
+</ul>
+<p>Cả hai chỉ lắng nghe <code>127.0.0.1</code> và <code>::1</code>. Đổi cổng trong <b>Settings → Ports</b>.</p>
 <h2>Adminer tích hợp</h2>
 <p>Mỗi site có lối tắt <b>open DB</b> mở database bằng Adminer tích hợp — không cần công cụ riêng.</p>
 {{img:adminer.png|Trình quản lý database Adminer tích hợp}}
@@ -303,6 +325,30 @@ export const pages = [
 <h2>Xem log trực tiếp</h2>
 <p>Theo dõi log dịch vụ trực tiếp trong app khi debug.</p>
 {{img:logs.png|Trình xem log trực tiếp}}` } },
+
+  { slug: "runtimes", group: "features",
+    en: { title: "Node.js and Python", desc: "Side-by-side Node.js and Python versions in Wagon R.", body: `
+<h1>Node.js and Python</h1>
+<p>The <b>Runtimes</b> menu installs several Node.js LTS versions and Python 3.10–3.15 (with pip) side by side. Click <b>Use</b> to make one active.</p>
+<h2>Add to PATH</h2>
+<p><b>Add to PATH</b> puts <code>&lt;home&gt;\\bin\\shims</code> first in your user PATH — no admin needed. New terminals then run <code>node</code>, <code>npm</code>, <code>npx</code>, <code>corepack</code>, <code>python</code>, <code>python3</code>, <code>pip</code> and <code>pip3</code> from the active version. If another install comes earlier on PATH, Wagon R warns you.</p>` },
+    vi: { title: "Node.js và Python", body: `
+<h1>Node.js và Python</h1>
+<p>Menu <b>Runtimes</b> cài song song nhiều bản Node.js LTS và Python 3.10–3.15 (kèm pip). Bấm <b>Use</b> để chọn bản đang dùng.</p>
+<h2>Thêm vào PATH</h2>
+<p><b>Add to PATH</b> đặt <code>&lt;home&gt;\\bin\\shims</code> lên đầu PATH của người dùng — không cần quyền admin. Terminal mở mới sẽ chạy <code>node</code>, <code>npm</code>, <code>npx</code>, <code>corepack</code>, <code>python</code>, <code>python3</code>, <code>pip</code>, <code>pip3</code> từ bản đang dùng. Nếu có bản cài khác đứng trước trên PATH, Wagon R sẽ cảnh báo.</p>` } },
+
+  { slug: "updates", group: "start",
+    en: { title: "Updates", desc: "How Wagon R updates itself.", body: `
+<h1>Updates</h1>
+<p>From v0.4.0, Wagon R checks GitHub when it starts. When a newer release exists it shows <b>Update available</b> with <b>Update now</b>, <b>Later</b> and <b>Skip this version</b>.</p>
+<p><b>Update now</b> downloads the release, checks its signature, stops running services, installs and restarts. Your sites, databases and settings are kept.</p>
+<div class="soon-box"><b>Note</b><p>Auto-update starts with 0.4.0, so install 0.4.0 by hand once if you have an older version. The installer is not Authenticode-signed yet, so Windows SmartScreen may still ask before it runs.</p></div>` },
+    vi: { title: "Cập nhật", body: `
+<h1>Cập nhật</h1>
+<p>Từ v0.4.0, Wagon R kiểm tra GitHub khi mở. Có bản mới thì hiện <b>Update available</b> với <b>Update now</b>, <b>Later</b> và <b>Skip this version</b>.</p>
+<p><b>Update now</b> tải bản mới, kiểm tra chữ ký, dừng các dịch vụ đang chạy, cài rồi khởi động lại. Site, database và cài đặt được giữ nguyên.</p>
+<div class="soon-box"><b>Lưu ý</b><p>Tự cập nhật có từ 0.4.0, nên nếu đang dùng bản cũ hơn hãy tự cài 0.4.0 một lần. Bộ cài chưa có chữ ký Authenticode, nên Windows SmartScreen vẫn có thể hỏi trước khi chạy.</p></div>` } },
 
   { slug: "share", group: "features",
     en: { title: "Share a site", desc: "Share a local site on the internet with Cloudflare Tunnel.", body: `
